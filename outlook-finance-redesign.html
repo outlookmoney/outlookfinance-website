@@ -1,0 +1,2198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Outlook Finance | Home Loans, Asset Finance & Business Lending – Bankstown NSW</title>
+<meta name="description" content="Outlook Finance – Bankstown's trusted mortgage broker. Home loans, low doc, self-employed, asset finance & business lending. ACL 418711. Call 1300 432 961.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:wght@300;400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+/* ===== CSS VARIABLES ===== */
+:root {
+  --navy: #0d1f3c;
+  --navy-mid: #162d52;
+  --navy-light: #1e3a6a;
+  --gold: #c9a84c;
+  --gold-light: #e2c97e;
+  --gold-pale: #f5edda;
+  --cream: #faf8f3;
+  --white: #ffffff;
+  --text: #1a1a2e;
+  --text-muted: #5a6070;
+  --border: #e2ddd3;
+  --success: #2d7a4f;
+  --error: #c0392b;
+  --shadow-sm: 0 2px 8px rgba(13,31,60,0.08);
+  --shadow-md: 0 8px 32px rgba(13,31,60,0.12);
+  --shadow-lg: 0 20px 60px rgba(13,31,60,0.18);
+  --radius: 12px;
+  --radius-lg: 20px;
+}
+
+/* ===== RESET & BASE ===== */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: 'DM Sans', sans-serif; background: var(--cream); color: var(--text); line-height: 1.6; overflow-x: hidden; }
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+button { cursor: pointer; border: none; font-family: inherit; }
+input, select, textarea { font-family: inherit; }
+
+/* ===== HEADER / NAV ===== */
+.site-header {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+  background: rgba(13,31,60,0.96); backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(201,168,76,0.2);
+  transition: all 0.3s ease;
+}
+.header-top {
+  background: var(--gold); padding: 6px 40px;
+  display: flex; justify-content: space-between; align-items: center;
+  font-size: 12px; color: var(--navy);
+}
+.header-top a { color: var(--navy); font-weight: 600; }
+.header-main {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 14px 40px; max-width: 1400px; margin: 0 auto;
+}
+.logo-wrap { display: flex; align-items: center; gap: 12px; }
+.logo-icon {
+  width: 44px; height: 44px; background: var(--gold);
+  border-radius: 8px; display: flex; align-items: center; justify-content: center;
+  font-family: 'Playfair Display', serif; font-weight: 900; font-size: 20px; color: var(--navy);
+}
+.logo-text { display: flex; flex-direction: column; }
+.logo-name { font-family: 'Playfair Display', serif; font-size: 20px; color: var(--white); font-weight: 700; line-height: 1; }
+.logo-tag { font-size: 10px; color: var(--gold-light); letter-spacing: 1.5px; text-transform: uppercase; }
+.main-nav { display: flex; align-items: center; gap: 4px; }
+.nav-item { position: relative; }
+.nav-link {
+  padding: 8px 14px; color: rgba(255,255,255,0.85); font-size: 13.5px; font-weight: 500;
+  border-radius: 8px; transition: all 0.2s; display: flex; align-items: center; gap: 4px;
+}
+.nav-link:hover, .nav-link.active { color: var(--white); background: rgba(201,168,76,0.15); }
+.nav-link svg { width: 12px; height: 12px; }
+.dropdown {
+  position: absolute; top: calc(100% + 8px); left: 0; min-width: 220px;
+  background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow-lg);
+  border: 1px solid var(--border); padding: 8px; opacity: 0; visibility: hidden;
+  transform: translateY(-8px); transition: all 0.2s;
+}
+.nav-item:hover .dropdown { opacity: 1; visibility: visible; transform: translateY(0); }
+.dropdown a {
+  display: flex; align-items: center; gap: 10px; padding: 10px 12px;
+  color: var(--text); font-size: 13px; border-radius: 8px; transition: all 0.15s;
+}
+.dropdown a:hover { background: var(--gold-pale); color: var(--navy); }
+.dropdown-icon { width: 28px; height: 28px; background: var(--gold-pale); border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: 14px; flex-shrink: 0; }
+.header-cta {
+  display: flex; align-items: center; gap: 10px;
+}
+.btn-call {
+  padding: 8px 16px; background: transparent; border: 1.5px solid rgba(201,168,76,0.5);
+  color: var(--gold-light); border-radius: 8px; font-size: 13px; font-weight: 500; transition: all 0.2s;
+}
+.btn-call:hover { background: rgba(201,168,76,0.1); border-color: var(--gold); }
+.btn-apply {
+  padding: 9px 20px; background: var(--gold); color: var(--navy);
+  border-radius: 8px; font-size: 13px; font-weight: 700; transition: all 0.2s; letter-spacing: 0.3px;
+}
+.btn-apply:hover { background: var(--gold-light); transform: translateY(-1px); box-shadow: 0 4px 16px rgba(201,168,76,0.4); }
+
+/* ===== HERO ===== */
+.hero {
+  position: relative; min-height: 100vh;
+  background: linear-gradient(135deg, #0a1628 0%, #0d1f3c 40%, #152943 70%, #1a3354 100%);
+  display: flex; align-items: center; overflow: hidden; padding-top: 90px;
+}
+.hero-bg-pattern {
+  position: absolute; inset: 0; opacity: 0.04;
+  background-image: repeating-linear-gradient(45deg, var(--gold) 0, var(--gold) 1px, transparent 0, transparent 50%);
+  background-size: 30px 30px;
+}
+.hero-orb-1 {
+  position: absolute; width: 600px; height: 600px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(201,168,76,0.12) 0%, transparent 70%);
+  top: -200px; right: -100px;
+}
+.hero-orb-2 {
+  position: absolute; width: 400px; height: 400px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(30,58,106,0.6) 0%, transparent 70%);
+  bottom: -100px; left: -100px;
+}
+.hero-content {
+  max-width: 1400px; margin: 0 auto; padding: 80px 40px;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; position: relative; z-index: 2;
+}
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(201,168,76,0.15); border: 1px solid rgba(201,168,76,0.3);
+  padding: 6px 14px; border-radius: 100px; font-size: 12px; color: var(--gold-light);
+  letter-spacing: 1px; text-transform: uppercase; margin-bottom: 24px;
+}
+.hero-badge::before { content: '●'; color: var(--gold); font-size: 8px; }
+.hero-title {
+  font-family: 'Playfair Display', serif; font-size: clamp(40px, 5vw, 68px);
+  color: var(--white); line-height: 1.1; font-weight: 700; margin-bottom: 20px;
+}
+.hero-title span { color: var(--gold); display: block; }
+.hero-sub { font-size: 17px; color: rgba(255,255,255,0.65); line-height: 1.7; margin-bottom: 36px; max-width: 480px; }
+.hero-actions { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 48px; }
+.btn-primary {
+  padding: 14px 28px; background: var(--gold); color: var(--navy);
+  border-radius: 10px; font-size: 15px; font-weight: 700; transition: all 0.25s;
+  box-shadow: 0 4px 20px rgba(201,168,76,0.35);
+}
+.btn-primary:hover { background: var(--gold-light); transform: translateY(-2px); box-shadow: 0 8px 30px rgba(201,168,76,0.45); }
+.btn-secondary {
+  padding: 14px 28px; background: rgba(255,255,255,0.08); color: var(--white);
+  border: 1.5px solid rgba(255,255,255,0.2); border-radius: 10px; font-size: 15px; font-weight: 500; transition: all 0.25s;
+}
+.btn-secondary:hover { background: rgba(255,255,255,0.14); border-color: rgba(255,255,255,0.4); }
+.hero-trust {
+  display: flex; align-items: center; gap: 24px; flex-wrap: wrap;
+}
+.trust-item { display: flex; align-items: center; gap: 8px; color: rgba(255,255,255,0.5); font-size: 13px; }
+.trust-dot { width: 6px; height: 6px; background: var(--gold); border-radius: 50%; }
+.hero-card {
+  background: rgba(255,255,255,0.06); border: 1px solid rgba(201,168,76,0.2);
+  border-radius: var(--radius-lg); padding: 32px; backdrop-filter: blur(10px);
+}
+.hero-card-title { font-family: 'Playfair Display', serif; font-size: 22px; color: var(--white); margin-bottom: 20px; }
+.rate-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 24px; }
+.rate-box {
+  background: rgba(255,255,255,0.06); border: 1px solid rgba(201,168,76,0.15);
+  border-radius: var(--radius); padding: 16px;
+}
+.rate-label { font-size: 11px; color: rgba(255,255,255,0.45); letter-spacing: 1px; text-transform: uppercase; margin-bottom: 6px; }
+.rate-value { font-family: 'Playfair Display', serif; font-size: 28px; color: var(--gold); font-weight: 700; line-height: 1; }
+.rate-sub { font-size: 11px; color: rgba(255,255,255,0.4); margin-top: 4px; }
+.quick-calc-label { font-size: 13px; color: rgba(255,255,255,0.6); margin-bottom: 10px; }
+.quick-input {
+  width: 100%; padding: 12px 16px; background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(201,168,76,0.3); border-radius: 8px; color: var(--white);
+  font-size: 15px; outline: none; transition: border-color 0.2s;
+}
+.quick-input:focus { border-color: var(--gold); }
+.quick-input::placeholder { color: rgba(255,255,255,0.3); }
+.quick-result {
+  margin-top: 12px; padding: 12px 16px; background: rgba(201,168,76,0.15);
+  border-radius: 8px; font-size: 14px; color: var(--gold-light);
+  display: flex; justify-content: space-between; align-items: center;
+}
+.quick-result strong { font-size: 20px; font-family: 'Playfair Display', serif; }
+
+/* ===== STATS BAR ===== */
+.stats-bar {
+  background: var(--navy); padding: 28px 40px;
+  border-bottom: 1px solid rgba(201,168,76,0.15);
+}
+.stats-inner {
+  max-width: 1400px; margin: 0 auto;
+  display: grid; grid-template-columns: repeat(4,1fr); gap: 20px;
+}
+.stat-item { text-align: center; border-right: 1px solid rgba(201,168,76,0.15); padding: 8px; }
+.stat-item:last-child { border-right: none; }
+.stat-num { font-family: 'Playfair Display', serif; font-size: 36px; color: var(--gold); font-weight: 700; line-height: 1; }
+.stat-label { font-size: 12px; color: rgba(255,255,255,0.5); text-transform: uppercase; letter-spacing: 1px; margin-top: 4px; }
+
+/* ===== SECTIONS ===== */
+.section { padding: 80px 40px; }
+.section-inner { max-width: 1400px; margin: 0 auto; }
+.section-label {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: 11px; color: var(--gold); text-transform: uppercase; letter-spacing: 2px;
+  margin-bottom: 14px;
+}
+.section-label::before { content: ''; width: 28px; height: 2px; background: var(--gold); }
+.section-title { font-family: 'Playfair Display', serif; font-size: clamp(28px,3.5vw,44px); color: var(--navy); font-weight: 700; line-height: 1.2; }
+.section-title-white { color: var(--white); }
+.section-sub { font-size: 16px; color: var(--text-muted); margin-top: 12px; max-width: 560px; line-height: 1.7; }
+.section-header-row { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 48px; gap: 20px; }
+.section-header { margin-bottom: 48px; }
+
+/* ===== PRODUCT CARDS ===== */
+.products-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; }
+.product-card {
+  background: var(--white); border-radius: var(--radius-lg); border: 1px solid var(--border);
+  padding: 32px; transition: all 0.3s; position: relative; overflow: hidden;
+}
+.product-card::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+  background: var(--gold); transform: scaleX(0); transform-origin: left; transition: transform 0.3s;
+}
+.product-card:hover { box-shadow: var(--shadow-md); transform: translateY(-4px); border-color: var(--gold-pale); }
+.product-card:hover::before { transform: scaleX(1); }
+.product-icon {
+  width: 52px; height: 52px; background: var(--gold-pale); border-radius: 12px;
+  display: flex; align-items: center; justify-content: center; font-size: 24px;
+  margin-bottom: 20px;
+}
+.product-title { font-family: 'Playfair Display', serif; font-size: 20px; color: var(--navy); font-weight: 700; margin-bottom: 10px; }
+.product-desc { font-size: 14px; color: var(--text-muted); line-height: 1.6; margin-bottom: 20px; }
+.product-features { list-style: none; margin-bottom: 24px; }
+.product-features li { font-size: 13px; color: var(--text-muted); padding: 5px 0; display: flex; align-items: center; gap: 8px; border-bottom: 1px solid var(--border); }
+.product-features li:last-child { border-bottom: none; }
+.product-features li::before { content: '→'; color: var(--gold); font-weight: 700; }
+.product-link {
+  font-size: 13px; font-weight: 600; color: var(--navy); display: flex; align-items: center; gap: 6px;
+  transition: gap 0.2s;
+}
+.product-link:hover { gap: 10px; color: var(--gold); }
+
+/* ===== CALCULATORS ===== */
+.calc-section { background: var(--navy); padding: 80px 40px; }
+.calc-tabs { display: flex; gap: 8px; margin-bottom: 36px; flex-wrap: wrap; }
+.calc-tab {
+  padding: 10px 20px; border-radius: 8px; font-size: 13px; font-weight: 600;
+  background: rgba(255,255,255,0.07); color: rgba(255,255,255,0.5);
+  border: 1px solid rgba(255,255,255,0.1); transition: all 0.2s;
+}
+.calc-tab:hover { background: rgba(201,168,76,0.1); color: var(--gold-light); }
+.calc-tab.active { background: var(--gold); color: var(--navy); border-color: var(--gold); }
+.calc-panel { display: none; }
+.calc-panel.active { display: block; }
+.calc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+.calc-inputs { background: rgba(255,255,255,0.06); border: 1px solid rgba(201,168,76,0.15); border-radius: var(--radius-lg); padding: 32px; }
+.calc-results { background: rgba(201,168,76,0.08); border: 1px solid rgba(201,168,76,0.25); border-radius: var(--radius-lg); padding: 32px; }
+.form-group { margin-bottom: 22px; }
+.form-label { font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 8px; display: block; font-weight: 500; }
+.form-control {
+  width: 100%; padding: 12px 16px; background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(201,168,76,0.25); border-radius: 8px; color: var(--white);
+  font-size: 15px; outline: none; transition: border-color 0.2s;
+}
+.form-control:focus { border-color: var(--gold); background: rgba(255,255,255,0.1); }
+.form-control option { background: var(--navy); color: var(--white); }
+.range-wrap { position: relative; }
+.range-input {
+  width: 100%; -webkit-appearance: none; height: 4px;
+  background: rgba(255,255,255,0.15); border-radius: 2px; outline: none; margin-top: 8px;
+}
+.range-input::-webkit-slider-thumb {
+  -webkit-appearance: none; width: 20px; height: 20px; background: var(--gold);
+  border-radius: 50%; cursor: pointer; box-shadow: 0 2px 8px rgba(201,168,76,0.4);
+}
+.range-label { display: flex; justify-content: space-between; font-size: 12px; color: rgba(255,255,255,0.4); margin-top: 6px; }
+.calc-result-title { font-family: 'Playfair Display', serif; font-size: 18px; color: var(--gold-light); margin-bottom: 24px; }
+.result-item { display: flex; justify-content: space-between; align-items: center; padding: 14px 0; border-bottom: 1px solid rgba(201,168,76,0.1); }
+.result-item:last-child { border-bottom: none; }
+.result-label { font-size: 13px; color: rgba(255,255,255,0.55); }
+.result-value { font-family: 'Playfair Display', serif; font-size: 22px; color: var(--gold); font-weight: 700; }
+.result-primary .result-value { font-size: 36px; }
+.calc-note { font-size: 11px; color: rgba(255,255,255,0.3); margin-top: 20px; line-height: 1.6; }
+.btn-calc { width: 100%; padding: 14px; background: var(--gold); color: var(--navy); border-radius: 10px; font-size: 15px; font-weight: 700; transition: all 0.2s; margin-top: 8px; }
+.btn-calc:hover { background: var(--gold-light); }
+
+/* ===== Q&A TOOL ===== */
+.qa-section { background: var(--cream); padding: 80px 40px; }
+.qa-container { max-width: 900px; margin: 0 auto; }
+.qa-intro { text-align: center; margin-bottom: 48px; }
+.qa-tabs { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-bottom: 36px; }
+.qa-tab {
+  padding: 10px 22px; border-radius: 100px; font-size: 13px; font-weight: 600;
+  border: 1.5px solid var(--border); color: var(--text-muted); background: var(--white); transition: all 0.2s;
+}
+.qa-tab:hover { border-color: var(--gold); color: var(--navy); }
+.qa-tab.active { background: var(--navy); border-color: var(--navy); color: var(--white); }
+.qa-panel { display: none; }
+.qa-panel.active { display: block; }
+.faq-item {
+  background: var(--white); border-radius: var(--radius); border: 1px solid var(--border);
+  margin-bottom: 10px; overflow: hidden; transition: box-shadow 0.2s;
+}
+.faq-item:hover { box-shadow: var(--shadow-sm); }
+.faq-item.open { border-color: var(--gold); box-shadow: var(--shadow-sm); }
+.faq-q {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 20px 24px; font-size: 15px; font-weight: 600; color: var(--navy); cursor: pointer;
+  background: none; width: 100%; text-align: left;
+}
+.faq-q:hover { color: var(--gold); }
+.faq-icon {
+  width: 28px; height: 28px; background: var(--gold-pale); border-radius: 50%;
+  display: flex; align-items: center; justify-content: center; font-size: 16px;
+  color: var(--navy); transition: all 0.25s; flex-shrink: 0;
+}
+.faq-item.open .faq-icon { background: var(--gold); transform: rotate(45deg); }
+.faq-a {
+  max-height: 0; overflow: hidden; transition: max-height 0.35s ease, padding 0.3s;
+  padding: 0 24px;
+}
+.faq-item.open .faq-a { max-height: 600px; padding: 0 24px 20px; }
+.faq-a-inner { font-size: 14px; color: var(--text-muted); line-height: 1.75; border-top: 1px solid var(--border); padding-top: 16px; }
+.faq-a-inner strong { color: var(--navy); }
+.faq-a-inner ul { margin: 10px 0 10px 16px; }
+.faq-a-inner ul li { margin-bottom: 6px; }
+.policy-table {
+  width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 12px;
+}
+.policy-table th {
+  background: var(--navy); color: var(--gold-light); padding: 10px 14px;
+  text-align: left; font-size: 12px; letter-spacing: 0.5px;
+}
+.policy-table td { padding: 10px 14px; border-bottom: 1px solid var(--border); color: var(--text); }
+.policy-table tr:hover td { background: var(--gold-pale); }
+.pill {
+  display: inline-flex; align-items: center; gap: 4px; padding: 3px 10px;
+  border-radius: 100px; font-size: 11px; font-weight: 700;
+}
+.pill-green { background: #dcfce7; color: #166534; }
+.pill-amber { background: #fef3c7; color: #92400e; }
+.pill-navy { background: var(--gold-pale); color: var(--navy); }
+
+/* ===== BLOG ===== */
+.blog-section { background: var(--white); padding: 80px 40px; }
+.blog-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 28px; }
+.blog-card {
+  border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border);
+  transition: all 0.3s; background: var(--white);
+}
+.blog-card:hover { box-shadow: var(--shadow-md); transform: translateY(-4px); }
+.blog-thumb {
+  height: 200px; position: relative; overflow: hidden;
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+}
+.blog-thumb-inner {
+  position: absolute; inset: 0; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 8px;
+}
+.blog-thumb-emoji { font-size: 48px; }
+.blog-thumb-title { font-family: 'Playfair Display', serif; font-size: 18px; color: var(--white); text-align: center; padding: 0 20px; line-height: 1.3; }
+.blog-thumb-bar { position: absolute; bottom: 0; left: 0; right: 0; height: 3px; background: var(--gold); }
+.blog-body { padding: 24px; }
+.blog-cat { font-size: 11px; color: var(--gold); text-transform: uppercase; letter-spacing: 1.5px; font-weight: 700; margin-bottom: 10px; }
+.blog-title { font-family: 'Playfair Display', serif; font-size: 18px; color: var(--navy); font-weight: 700; margin-bottom: 10px; line-height: 1.3; }
+.blog-excerpt { font-size: 13px; color: var(--text-muted); line-height: 1.6; margin-bottom: 16px; }
+.blog-meta { display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: var(--text-muted); }
+.blog-tag { background: var(--gold-pale); color: var(--navy); padding: 3px 10px; border-radius: 100px; font-weight: 600; }
+.blog-cta { text-align: center; margin-top: 40px; }
+.blog-calc-embed {
+  background: var(--gold-pale); border: 1px solid var(--gold-light); border-radius: var(--radius);
+  padding: 20px 24px; margin: 20px 0; display: flex; align-items: center; gap: 16px;
+}
+.blog-calc-embed span { font-size: 13px; color: var(--navy); }
+.blog-calc-embed strong { font-weight: 700; }
+.blog-calc-link { margin-left: auto; padding: 8px 16px; background: var(--navy); color: var(--gold-light); border-radius: 8px; font-size: 12px; font-weight: 700; transition: all 0.2s; flex-shrink: 0; }
+.blog-calc-link:hover { background: var(--navy-light); }
+
+/* ===== WHY CHOOSE US ===== */
+.why-section { padding: 80px 40px; background: var(--navy); }
+.why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+.why-features { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.why-item { background: rgba(255,255,255,0.04); border: 1px solid rgba(201,168,76,0.15); border-radius: var(--radius); padding: 24px; transition: all 0.3s; }
+.why-item:hover { background: rgba(201,168,76,0.08); border-color: rgba(201,168,76,0.3); }
+.why-icon { font-size: 28px; margin-bottom: 12px; }
+.why-title { font-size: 15px; font-weight: 700; color: var(--white); margin-bottom: 6px; }
+.why-desc { font-size: 13px; color: rgba(255,255,255,0.5); line-height: 1.6; }
+.why-text .section-sub { color: rgba(255,255,255,0.6); }
+.accreditations { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px; }
+.accred-badge {
+  padding: 8px 16px; background: rgba(255,255,255,0.06); border: 1px solid rgba(201,168,76,0.2);
+  border-radius: 8px; font-size: 12px; color: rgba(255,255,255,0.6); font-weight: 500;
+}
+
+/* ===== REFERRAL / PARTNER ===== */
+.partner-section { padding: 80px 40px; background: var(--white); }
+.partner-card {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+  border-radius: var(--radius-lg); padding: 48px; display: grid;
+  grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;
+  position: relative; overflow: hidden;
+}
+.partner-card::after {
+  content: ''; position: absolute; top: -40px; right: -40px; width: 200px; height: 200px;
+  border-radius: 50%; background: rgba(201,168,76,0.08);
+}
+.partner-text .section-title { font-size: 32px; color: var(--white); }
+.partner-text .section-sub { color: rgba(255,255,255,0.6); }
+.partner-benefits { list-style: none; margin-top: 20px; }
+.partner-benefits li { color: rgba(255,255,255,0.75); font-size: 14px; padding: 8px 0; display: flex; align-items: center; gap: 10px; border-bottom: 1px solid rgba(255,255,255,0.07); }
+.partner-benefits li:last-child { border-bottom: none; }
+.partner-benefits li::before { content: '✓'; color: var(--gold); font-weight: 700; }
+.partner-form-card {
+  background: rgba(255,255,255,0.07); border: 1px solid rgba(201,168,76,0.2);
+  border-radius: var(--radius-lg); padding: 32px;
+}
+.partner-form-title { font-size: 18px; color: var(--white); font-weight: 600; margin-bottom: 20px; }
+
+/* ===== CONTACT ===== */
+.contact-section { padding: 80px 40px; background: var(--cream); }
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; }
+.contact-info-item { display: flex; align-items: flex-start; gap: 16px; margin-bottom: 28px; }
+.contact-icon { width: 44px; height: 44px; background: var(--navy); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0; }
+.contact-label { font-size: 12px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 4px; }
+.contact-value { font-size: 15px; color: var(--navy); font-weight: 600; }
+.contact-value a { color: var(--navy); }
+.contact-form-card { background: var(--white); border-radius: var(--radius-lg); padding: 36px; box-shadow: var(--shadow-md); }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.form-group-light { margin-bottom: 18px; }
+.form-label-light { font-size: 13px; color: var(--text-muted); margin-bottom: 6px; display: block; font-weight: 500; }
+.form-control-light {
+  width: 100%; padding: 12px 16px; background: var(--cream);
+  border: 1.5px solid var(--border); border-radius: 8px; color: var(--text);
+  font-size: 14px; outline: none; transition: border-color 0.2s;
+}
+.form-control-light:focus { border-color: var(--navy); background: var(--white); }
+.form-control-light option { background: white; }
+
+/* ===== FOOTER ===== */
+.site-footer { background: var(--navy); padding: 64px 40px 0; }
+.footer-grid { max-width: 1400px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px; padding-bottom: 48px; border-bottom: 1px solid rgba(201,168,76,0.15); }
+.footer-brand .logo-name { font-size: 22px; margin-bottom: 4px; }
+.footer-desc { font-size: 13px; color: rgba(255,255,255,0.45); line-height: 1.7; margin-top: 16px; max-width: 280px; }
+.footer-acl { margin-top: 16px; font-size: 12px; color: rgba(255,255,255,0.3); }
+.footer-socials { display: flex; gap: 10px; margin-top: 20px; }
+.social-btn { width: 36px; height: 36px; background: rgba(255,255,255,0.06); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 14px; color: rgba(255,255,255,0.5); transition: all 0.2s; text-decoration: none; }
+.social-btn:hover { background: rgba(201,168,76,0.2); color: var(--gold-light); }
+.footer-heading { font-size: 13px; font-weight: 700; color: var(--gold-light); text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 20px; }
+.footer-links { list-style: none; }
+.footer-links li { margin-bottom: 10px; }
+.footer-links a { font-size: 13.5px; color: rgba(255,255,255,0.5); transition: color 0.2s; }
+.footer-links a:hover { color: var(--gold-light); }
+.footer-bottom {
+  max-width: 1400px; margin: 0 auto; padding: 20px 0;
+  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
+}
+.footer-bottom-text { font-size: 12px; color: rgba(255,255,255,0.3); }
+
+/* ===== INTERACTIVE ELIGIBILITY QUIZ ===== */
+.quiz-section { background: var(--gold-pale); padding: 80px 40px; }
+.quiz-card {
+  max-width: 760px; margin: 0 auto; background: var(--white);
+  border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); overflow: hidden;
+}
+.quiz-progress-bar { height: 4px; background: var(--border); }
+.quiz-progress-fill { height: 100%; background: var(--gold); transition: width 0.4s ease; }
+.quiz-header { background: var(--navy); padding: 32px 40px; text-align: center; }
+.quiz-step-label { font-size: 11px; color: rgba(255,255,255,0.4); text-transform: uppercase; letter-spacing: 2px; margin-bottom: 8px; }
+.quiz-question { font-family: 'Playfair Display', serif; font-size: 22px; color: var(--white); font-weight: 700; line-height: 1.3; }
+.quiz-body { padding: 36px 40px; }
+.quiz-options { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.quiz-opt {
+  padding: 16px 20px; border: 2px solid var(--border); border-radius: var(--radius);
+  background: var(--white); text-align: left; font-size: 14px; color: var(--text);
+  transition: all 0.2s; cursor: pointer;
+}
+.quiz-opt:hover { border-color: var(--gold); background: var(--gold-pale); }
+.quiz-opt.selected { border-color: var(--navy); background: var(--navy); color: var(--white); }
+.quiz-opt-title { font-weight: 600; margin-bottom: 3px; }
+.quiz-opt-sub { font-size: 12px; opacity: 0.65; }
+.quiz-nav { display: flex; justify-content: space-between; align-items: center; margin-top: 28px; }
+.quiz-back { background: none; color: var(--text-muted); font-size: 14px; font-weight: 500; padding: 8px; }
+.quiz-next { padding: 12px 28px; background: var(--navy); color: var(--white); border-radius: 8px; font-size: 14px; font-weight: 600; transition: all 0.2s; }
+.quiz-next:hover { background: var(--navy-light); }
+.quiz-result { padding: 40px; text-align: center; }
+.quiz-result-icon { font-size: 56px; margin-bottom: 16px; }
+.quiz-result-title { font-family: 'Playfair Display', serif; font-size: 26px; color: var(--navy); margin-bottom: 12px; }
+.quiz-result-text { font-size: 15px; color: var(--text-muted); line-height: 1.7; margin-bottom: 28px; }
+.quiz-result-products { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-bottom: 28px; }
+.result-pill { padding: 6px 16px; border-radius: 100px; font-size: 13px; font-weight: 600; background: var(--gold-pale); color: var(--navy); }
+
+/* ===== MOBILE ===== */
+@media (max-width: 900px) {
+  .header-top { display: none; }
+  .header-main { padding: 14px 20px; }
+  .main-nav { display: none; }
+  .hero-content { grid-template-columns: 1fr; gap: 40px; padding: 60px 20px; }
+  .stats-inner { grid-template-columns: repeat(2,1fr); }
+  .products-grid { grid-template-columns: 1fr; }
+  .calc-grid { grid-template-columns: 1fr; }
+  .blog-grid { grid-template-columns: 1fr; }
+  .why-grid { grid-template-columns: 1fr; }
+  .why-features { grid-template-columns: 1fr; }
+  .partner-card { grid-template-columns: 1fr; }
+  .contact-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .section { padding: 50px 20px; }
+  .calc-section, .why-section, .blog-section, .partner-section, .contact-section, .quiz-section { padding: 50px 20px; }
+  .quiz-options { grid-template-columns: 1fr; }
+  .form-row { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="site-header" id="site-header">
+  <div class="header-top">
+    <span>🏦 ACL 418711 | ABN 73 132 561 874 | 📍 Level 2, 300 Chapel Rd, Bankstown NSW 2200 | Western Sydney's Trusted Finance Broker</span>
+    <a href="tel:1300432961">📞 1300 432 961</a>
+  </div>
+  <div class="header-main">
+    <div class="logo-wrap">
+      <div class="logo-icon">O</div>
+      <div class="logo-text">
+        <span class="logo-name">Outlook Finance</span>
+        <span class="logo-tag">Bankstown · Est. 2010</span>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <div class="nav-item">
+        <a class="nav-link active" href="#home">Home</a>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="#products">Home Loans <svg viewBox="0 0 10 6" fill="none"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a>
+        <div class="dropdown">
+          <a href="#"><span class="dropdown-icon">🏠</span> First Home Buyers</a>
+          <a href="#"><span class="dropdown-icon">📈</span> Investment Property</a>
+          <a href="#"><span class="dropdown-icon">🔄</span> Refinance & Cashout</a>
+          <a href="#"><span class="dropdown-icon">📋</span> Low Doc / Self-Employed</a>
+          <a href="#"><span class="dropdown-icon">🌏</span> Non-Resident Loans</a>
+          <a href="#"><span class="dropdown-icon">🏦</span> SMSF Lending</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="#products">Asset Finance <svg viewBox="0 0 10 6" fill="none"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a>
+        <div class="dropdown">
+          <a href="#"><span class="dropdown-icon">🚗</span> Car & Motor Vehicle</a>
+          <a href="#"><span class="dropdown-icon">🚛</span> Commercial Equipment</a>
+          <a href="#"><span class="dropdown-icon">⚡</span> No-Financials Required</a>
+          <a href="#"><span class="dropdown-icon">🏗️</span> Heavy Machinery</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="#products">Business <svg viewBox="0 0 10 6" fill="none"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a>
+        <div class="dropdown">
+          <a href="#"><span class="dropdown-icon">💼</span> Business Working Capital</a>
+          <a href="#"><span class="dropdown-icon">🧾</span> Invoice Finance</a>
+          <a href="#"><span class="dropdown-icon">🌐</span> Trade Finance</a>
+          <a href="#"><span class="dropdown-icon">📄</span> No Doc Loans</a>
+          <a href="#"><span class="dropdown-icon">🏢</span> Commercial Property</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="#calculators">Calculators</a>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="#blog">Blog</a>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="#contact">Contact</a>
+      </div>
+    </nav>
+    <div class="header-cta">
+      <a class="btn-call" href="tel:1300432961">1300 432 961</a>
+      <a class="btn-apply" href="#contact">Get Pre-Approved →</a>
+    </div>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="hero-bg-pattern"></div>
+  <div class="hero-orb-1"></div>
+  <div class="hero-orb-2"></div>
+  <div class="hero-content">
+    <div class="hero-left">
+      <div class="hero-badge">Western Sydney's #1 Finance Broker</div>
+      <h1 class="hero-title">
+        Finance Solutions
+        <span>That Work For</span>
+        <span style="color:#e2c97e">Real Australians.</span>
+      </h1>
+      <p class="hero-sub">From first home buyers to self-employed tradies, we find the right loan when banks say no. Home loans, asset finance, low doc, and business lending — with access to a wide range of specialist and mainstream lenders.</p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="#quiz">Check My Eligibility →</a>
+        <a class="btn-secondary" href="#calculators">Use Our Calculators</a>
+      </div>
+      <div class="hero-trust">
+        <div class="trust-item"><div class="trust-dot"></div>ACL 418711 Licensed</div>
+        <div class="trust-item"><div class="trust-dot"></div>Wide Lender Panel</div>
+        <div class="trust-item"><div class="trust-dot"></div>No fee to apply</div>
+        <div class="trust-item"><div class="trust-dot"></div>Bankstown Based</div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-card">
+        <div class="hero-card-title">Today's Indicative Rates</div>
+        <div class="rate-grid">
+          <div class="rate-box">
+            <div class="rate-label">Home Loan (Variable)</div>
+            <div class="rate-value">5.94<span style="font-size:16px">%</span></div>
+            <div class="rate-sub">p.a. comparison rate*</div>
+          </div>
+          <div class="rate-box">
+            <div class="rate-label">Fixed 2yr</div>
+            <div class="rate-value">5.79<span style="font-size:16px">%</span></div>
+            <div class="rate-sub">p.a. comparison rate*</div>
+          </div>
+          <div class="rate-box">
+            <div class="rate-label">Low Doc</div>
+            <div class="rate-value">6.89<span style="font-size:16px">%</span></div>
+            <div class="rate-sub">p.a. from</div>
+          </div>
+          <div class="rate-box">
+            <div class="rate-label">Asset Finance</div>
+            <div class="rate-value">7.49<span style="font-size:16px">%</span></div>
+            <div class="rate-sub">p.a. from</div>
+          </div>
+        </div>
+        <div class="quick-calc-label">Quick repayment estimate:</div>
+        <input class="quick-input" type="number" id="heroLoan" placeholder="Enter loan amount e.g. 500000" oninput="heroCalc()">
+        <div class="quick-result" id="heroResult" style="display:none">
+          <span>Est. monthly repayment</span>
+          <strong id="heroResultVal"></strong>
+        </div>
+        <div style="font-size:11px;color:rgba(255,255,255,0.25);margin-top:12px">*Comparison rates based on $150,000 over 25 years. Rates indicative only.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== STATS BAR ===== -->
+<div class="stats-bar">
+  <div class="stats-inner">
+    <div class="stat-item"><div class="stat-num">$2B+</div><div class="stat-label">Loans Settled</div></div>
+    <div class="stat-item"><div class="stat-num">Many</div><div class="stat-label">Lender Options</div></div>
+    <div class="stat-item"><div class="stat-num">15+</div><div class="stat-label">Years Experience</div></div>
+    <div class="stat-item"><div class="stat-num">98%</div><div class="stat-label">Client Satisfaction</div></div>
+  </div>
+</div>
+
+<!-- ===== PRODUCTS ===== -->
+<section class="section" id="products">
+  <div class="section-inner">
+    <div class="section-header-row">
+      <div>
+        <div class="section-label">Our Solutions</div>
+        <h2 class="section-title">Lending for Every Situation</h2>
+        <p class="section-sub">Whether you're buying your first home, refinancing, or growing your business — we have a solution.</p>
+      </div>
+      <a class="btn-apply" href="#quiz" style="white-space:nowrap;padding:12px 24px;display:inline-block">Find My Product →</a>
+    </div>
+    <div class="products-grid">
+      <!-- Home Loans -->
+      <div class="product-card">
+        <div class="product-icon">🏠</div>
+        <div class="product-title">Home Loans</div>
+        <div class="product-desc">From first home buyers to seasoned investors. We access a wide range of specialist and mainstream lenders to find the right rate and structure for your situation.</div>
+        <ul class="product-features">
+          <li>First home buyers — up to 95% LVR with LMI</li>
+          <li>Owner-occupied & investment loans</li>
+          <li>Variable, fixed & split rates</li>
+          <li>Refinance + cashout options</li>
+          <li>SMSF & non-resident lending</li>
+        </ul>
+        <a href="#" class="product-link">Explore home loans →</a>
+      </div>
+      <!-- Low Doc -->
+      <div class="product-card">
+        <div class="product-icon">📋</div>
+        <div class="product-title">Self-Employed & Low Doc</div>
+        <div class="product-desc">Tradies, sole traders, business owners — we specialise in lending for self-employed borrowers who can't provide 2 years of tax returns.</div>
+        <ul class="product-features">
+          <li>Low doc from 1 year ABN</li>
+          <li>BAS or accountant letter options</li>
+          <li>Residential & commercial property</li>
+          <li>Up to 80% LVR low doc</li>
+          <li>No-doc commercial options available</li>
+        </ul>
+        <a href="#" class="product-link">Self-employed options →</a>
+      </div>
+      <!-- Asset Finance -->
+      <div class="product-card">
+        <div class="product-icon">🚗</div>
+        <div class="product-title">Asset Finance</div>
+        <div class="product-desc">Fund vehicles, equipment and machinery with driver's licence + Medicare card only. 100% funded with same-day approvals available.</div>
+        <ul class="product-features">
+          <li>Cars, utes, vans & trucks</li>
+          <li>No financials required (under $150K)</li>
+          <li>Chattel mortgage, lease & hire purchase</li>
+          <li>Tax-effective structures</li>
+          <li>New & used assets accepted</li>
+        </ul>
+        <a href="#" class="product-link">Get asset finance →</a>
+      </div>
+      <!-- Commercial -->
+      <div class="product-card">
+        <div class="product-icon">🏢</div>
+        <div class="product-title">Commercial Property</div>
+        <div class="product-desc">Finance commercial, industrial and retail property. Access 30-year loan terms and flexible documentation options through our specialist lender network.</div>
+        <ul class="product-features">
+          <li>No-doc & lease-doc options</li>
+          <li>Up to 75% LVR on commercial</li>
+          <li>30-year loan terms</li>
+          <li>SMSF commercial property</li>
+          <li>Development finance</li>
+        </ul>
+        <a href="#" class="product-link">Commercial solutions →</a>
+      </div>
+      <!-- Business -->
+      <div class="product-card">
+        <div class="product-icon">💼</div>
+        <div class="product-title">Business Lending</div>
+        <div class="product-desc">Working capital, invoice finance and trade finance to keep your business moving. Fast approval, flexible terms, minimal paperwork.</div>
+        <ul class="product-features">
+          <li>Business loans up to $5M</li>
+          <li>Invoice & debtor finance</li>
+          <li>Trade finance & import funding</li>
+          <li>Line of credit facilities</li>
+          <li>Cash flow based lending</li>
+        </ul>
+        <a href="#" class="product-link">Business solutions →</a>
+      </div>
+      <!-- Refinance -->
+      <div class="product-card">
+        <div class="product-icon">🔄</div>
+        <div class="product-title">Refinance & Switch</div>
+        <div class="product-desc">Paying too much with a specialist or non-bank lender? We specialise in refinancing out of high-rate loans and saving you thousands.</div>
+        <ul class="product-features">
+          <li>Non-bank &amp; specialist lender refinance</li>
+          <li>Cashout for renovations or investment</li>
+          <li>Debt consolidation</li>
+          <li>Rate & cash-back deals available</li>
+          <li>Free rate comparison service</li>
+        </ul>
+        <a href="#" class="product-link">Refinance options →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CALCULATORS ===== -->
+<section class="calc-section" id="calculators">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-label" style="color:var(--gold)">Financial Tools</div>
+      <h2 class="section-title section-title-white">Loan Calculators</h2>
+      <p class="section-sub" style="color:rgba(255,255,255,0.55)">Free, instant calculations. No email required. Results are estimates only — book a free consult for accurate numbers.</p>
+    </div>
+    <div class="calc-tabs">
+      <button class="calc-tab active" onclick="switchCalc('repayment',this)">Repayment</button>
+      <button class="calc-tab" onclick="switchCalc('borrow',this)">Borrowing Power</button>
+      <button class="calc-tab" onclick="switchCalc('stamp',this)">Stamp Duty</button>
+      <button class="calc-tab" onclick="switchCalc('lvr',this)">LVR & LMI</button>
+      <button class="calc-tab" onclick="switchCalc('comparison',this)">Comparison Rate</button>
+    </div>
+
+    <!-- REPAYMENT CALC -->
+    <div class="calc-panel active" id="calc-repayment">
+      <div class="calc-grid">
+        <div class="calc-inputs">
+          <div class="form-group">
+            <label class="form-label">Loan Amount</label>
+            <input class="form-control" type="number" id="r_amount" value="600000" oninput="calcRepayment()">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Interest Rate (% p.a.)</label>
+            <div class="range-wrap">
+              <input class="form-control" type="number" id="r_rate" value="5.94" step="0.01" oninput="calcRepayment()">
+              <input class="range-input" type="range" min="2" max="12" step="0.05" value="5.94" oninput="document.getElementById('r_rate').value=this.value;calcRepayment()">
+              <div class="range-label"><span>2%</span><span>12%</span></div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Loan Term (years)</label>
+            <select class="form-control" id="r_term" onchange="calcRepayment()">
+              <option value="30">30 years</option>
+              <option value="25" selected>25 years</option>
+              <option value="20">20 years</option>
+              <option value="15">15 years</option>
+              <option value="10">10 years</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Repayment Type</label>
+            <select class="form-control" id="r_type" onchange="calcRepayment()">
+              <option value="pi">Principal & Interest</option>
+              <option value="io">Interest Only</option>
+            </select>
+          </div>
+          <button class="btn-calc" onclick="calcRepayment()">Calculate Repayments</button>
+        </div>
+        <div class="calc-results">
+          <div class="calc-result-title">Your Repayment Estimate</div>
+          <div class="result-item result-primary">
+            <span class="result-label">Monthly Repayment</span>
+            <span class="result-value" id="r_monthly">$3,842</span>
+          </div>
+          <div class="result-item">
+            <span class="result-label">Fortnightly</span>
+            <span class="result-value" id="r_fort">$1,771</span>
+          </div>
+          <div class="result-item">
+            <span class="result-label">Weekly</span>
+            <span class="result-value" id="r_weekly">$886</span>
+          </div>
+          <div class="result-item">
+            <span class="result-label">Total Interest Payable</span>
+            <span class="result-value" id="r_interest">$552,600</span>
+          </div>
+          <div class="result-item">
+            <span class="result-label">Total Loan Cost</span>
+            <span class="result-value" id="r_total">$1,152,600</span>
+          </div>
+          <div class="calc-note">⚠ These are estimates only. Actual repayments depend on the lender's rate, fees, and your loan structure. <a href="#contact" style="color:var(--gold-light)">Speak to Atish</a> for an accurate quote.</div>
+          <div style="margin-top:20px"><a class="btn-apply" href="#contact" style="display:block;text-align:center;padding:12px">Get My Actual Rate →</a></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BORROWING POWER CALC -->
+    <div class="calc-panel" id="calc-borrow">
+      <div class="calc-grid">
+        <div class="calc-inputs">
+          <div class="form-group">
+            <label class="form-label">Employment Type</label>
+            <select class="form-control" id="b_emp" onchange="calcBorrow()">
+              <option value="1">PAYG – Full Time</option>
+              <option value="0.9">PAYG – Part Time / Casual</option>
+              <option value="0.8">Self-Employed (2yr tax returns)</option>
+              <option value="0.75">Self-Employed (low doc)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Gross Annual Income (Applicant 1)</label>
+            <input class="form-control" type="number" id="b_income1" value="120000" oninput="calcBorrow()">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Gross Annual Income (Applicant 2 – optional)</label>
+            <input class="form-control" type="number" id="b_income2" value="0" oninput="calcBorrow()">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Monthly Expenses / Commitments</label>
+            <input class="form-control" type="number" id="b_expenses" value="2500" oninput="calcBorrow()">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Existing Loan Repayments (monthly)</label>
+            <input class="form-control" type="number" id="b_existing" value="0" oninput="calcBorrow()">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Number of Dependants</label>
+            <select class="form-control" id="b_deps" onchange="calcBorrow()">
+              <option value="0">0</option>
+              <option value="400">1</option>
+              <option value="700">2</option>
+              <option value="950">3+</option>
+            </select>
+          </div>
+          <button class="btn-calc" onclick="calcBorrow()">Calculate Borrowing Power</button>
+        </div>
+        <div class="calc-results">
+          <div class="calc-result-title">Estimated Borrowing Power</div>
+          <div class="result-item result-primary">
+            <span class="result-label">You may borrow up to</span>
+            <span class="result-value" id="b_power">$720,000</span>
+          </div>
+          <div class="result-item">
+            <span class="result-label">Conservative estimate</span>
+            <span class="result-value" id="b_conservative">$620,000</span>
+          </div>
+          <div class="result-item">
+            <span class="result-label">Monthly repayment at max</span>
+            <span class="result-value" id="b_repayment">$4,312</span>
+          </div>
+          <div class="result-item">
+            <span class="result-label">Serviceability buffer rate</span>
+            <span class="result-value" id="b_bufrate">9.0%</span>
+          </div>
+          <div id="b_message" style="margin-top:16px;padding:12px 16px;background:rgba(201,168,76,0.15);border-radius:8px;font-size:13px;color:var(--gold-light);line-height:1.6"></div>
+          <div class="calc-note">APRA serviceability buffer applied at +3% above assessment rate. This is an estimate only.</div>
+          <div style="margin-top:20px"><a class="btn-apply" href="#contact" style="display:block;text-align:center;padding:12px">Book Free Assessment →</a></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- STAMP DUTY CALC -->
+    <div class="calc-panel" id="calc-stamp">
+      <div class="calc-grid">
+        <div class="calc-inputs">
+          <div class="form-group">
+            <label class="form-label">State / Territory</label>
+            <select class="form-control" id="s_state" onchange="calcStamp()">
+              <option value="NSW" selected>New South Wales</option>
+              <option value="VIC">Victoria</option>
+              <option value="QLD">Queensland</option>
+              <option value="WA">Western Australia</option>
+              <option value="SA">South Australia</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Property Value / Purchase Price</label>
+            <input class="form-control" type="number" id="s_value" value="800000" oninput="calcStamp()">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Buyer Type</label>
+            <select class="form-control" id="s_buyer" onchange="calcStamp()">
+              <option value="owner">Owner-Occupied</option>
+              <option value="fhb">First Home Buyer</option>
+              <option value="investor">Investor</option>
+              <option value="foreign">Foreign Purchaser</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Property Type</label>
+            <select class="form-control" id="s_proptype" onchange="calcStamp()">
+              <option value="established">Established Property</option>
+              <option value="new">New Build / Off-the-Plan</option>
+              <option value="land">Vacant Land</option>
+            </select>
+          </div>
+          <button class="btn-calc" onclick="calcStamp()">Calculate Stamp Duty</button>
+        </div>
+        <div class="calc-results">
+          <div class="calc-result-title">Stamp Duty Estimate</div>
+          <div class="result-item result-primary">
+            <span class="result-label">Stamp Duty Payable</span>
+            <span class="result-value" id="s_duty">$31,490</span>
+          </div>
+          <div class="result-item">
+            <span class="result-label">Concession / Grant</span>
+            <span class="result-value" id="s_concession">$0</span>
+          </div>
+          <div class="result-item">
+            <span class="result-label">Net Stamp Duty</span>
+            <span class="result-value" id="s_net">$31,490</span>
+          </div>
+          <div class="result-item">
+            <span class="result-label">Transfer / Registration Fees (est.)</span>
+            <span class="result-value" id="s_transfer">$1,040</span>
+          </div>
+          <div class="result-item">
+            <span class="result-label">Total Government Fees (est.)</span>
+            <span class="result-value" id="s_total">$32,530</span>
+          </div>
+          <div id="s_fhbmsg" style="display:none;margin-top:16px;padding:12px 16px;background:rgba(45,122,79,0.15);border-radius:8px;font-size:13px;color:#5cd68b;line-height:1.6"></div>
+          <div class="calc-note">Stamp duty calculations are indicative. Concessions vary. Always confirm with your solicitor or State Revenue Office.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- LVR CALC -->
+    <div class="calc-panel" id="calc-lvr">
+      <div class="calc-grid">
+        <div class="calc-inputs">
+          <div class="form-group">
+            <label class="form-label">Property Value (Valuation)</label>
+            <input class="form-control" type="number" id="l_value" value="750000" oninput="calcLVR()">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Loan Amount Required</label>
+            <input class="form-control" type="number" id="l_loan" value="600000" oninput="calcLVR()">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Loan Purpose</label>
+            <select class="form-control" id="l_purpose" onchange="calcLVR()">
+              <option value="owner">Owner-Occupied</option>
+              <option value="invest">Investment Property</option>
+              <option value="lowdoc">Low Doc</option>
+              <option value="commercial">Commercial Property</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Borrower Type</label>
+            <select class="form-control" id="l_btype" onchange="calcLVR()">
+              <option value="payg">PAYG Employee</option>
+              <option value="selfemployed">Self-Employed</option>
+              <option value="smsf">SMSF</option>
+              <option value="foreign">Non-Resident / Foreign</option>
+            </select>
+          </div>
+          <button class="btn-calc" onclick="calcLVR()">Calculate LVR & LMI</button>
+        </div>
+        <div class="calc-results">
+          <div class="calc-result-title">LVR Analysis</div>
+          <div class="result-item result-primary">
+            <span class="result-label">Your LVR</span>
+            <span class="result-value" id="l_lvr">80.0%</span>
+          </div>
+          <div class="result-item">
+            <span class="result-label">Deposit / Equity</span>
+            <span class="result-value" id="l_deposit">$150,000</span>
+          </div>
+          <div class="result-item">
+            <span class="result-label">LMI Payable (est.)</span>
+            <span class="result-value" id="l_lmi">$0</span>
+          </div>
+          <div class="result-item">
+            <span class="result-label">LMI Status</span>
+            <span class="result-value" id="l_lmistatus">✅ Not Required</span>
+          </div>
+          <div class="result-item">
+            <span class="result-label">Max Lendable (at 80%)</span>
+            <span class="result-value" id="l_max">$600,000</span>
+          </div>
+          <div id="l_message" style="margin-top:16px;padding:12px 16px;background:rgba(201,168,76,0.12);border-radius:8px;font-size:13px;color:var(--gold-light);line-height:1.6"></div>
+          <div class="calc-note">LMI estimates are approximate. Actual premium depends on lender, insurer (Helia/QBE), and loan terms.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- COMPARISON RATE CALC -->
+    <div class="calc-panel" id="calc-comparison">
+      <div class="calc-grid">
+        <div class="calc-inputs">
+          <div class="form-group">
+            <label class="form-label">Advertised Interest Rate (% p.a.)</label>
+            <input class="form-control" type="number" id="c_rate" value="5.74" step="0.01" oninput="calcComparison()">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Loan Amount</label>
+            <input class="form-control" type="number" id="c_amount" value="150000" oninput="calcComparison()">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Loan Term (years)</label>
+            <select class="form-control" id="c_term" onchange="calcComparison()">
+              <option value="30">30 years</option>
+              <option value="25" selected>25 years</option>
+              <option value="20">20 years</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Annual Fee</label>
+            <input class="form-control" type="number" id="c_annual" value="395" oninput="calcComparison()">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Upfront Establishment Fee</label>
+            <input class="form-control" type="number" id="c_upfront" value="600" oninput="calcComparison()">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Monthly Fee</label>
+            <input class="form-control" type="number" id="c_monthly_fee" value="0" oninput="calcComparison()">
+          </div>
+          <button class="btn-calc" onclick="calcComparison()">Calculate Comparison Rate</button>
+        </div>
+        <div class="calc-results">
+          <div class="calc-result-title">Comparison Rate Result</div>
+          <div class="result-item result-primary">
+            <span class="result-label">Comparison Rate</span>
+            <span class="result-value" id="cmp_rate">6.09%</span>
+          </div>
+          <div class="result-item">
+            <span class="result-label">Advertised Rate</span>
+            <span class="result-value" id="cmp_adv">5.74%</span>
+          </div>
+          <div class="result-item">
+            <span class="result-label">Rate Difference</span>
+            <span class="result-value" id="cmp_diff">+0.35%</span>
+          </div>
+          <div class="result-item">
+            <span class="result-label">Total Fees Over Term</span>
+            <span class="result-value" id="cmp_fees">$10,475</span>
+          </div>
+          <div class="result-item">
+            <span class="result-label">Monthly Repayment (incl. fees)</span>
+            <span class="result-value" id="cmp_monthly">$961</span>
+          </div>
+          <div class="calc-note">Comparison rate calculated per NCCP Act 2009 on $150,000 over 25 years. Warning: this comparison rate is true only for this example. Different amounts/terms will result in a different comparison rate.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ELIGIBILITY QUIZ ===== -->
+<section class="quiz-section" id="quiz">
+  <div class="section-inner">
+    <div class="qa-intro">
+      <div class="section-label" style="justify-content:center">Smart Matching</div>
+      <h2 class="section-title">Find Your Loan in 60 Seconds</h2>
+      <p class="section-sub" style="margin:12px auto 0;text-align:center">Answer 5 quick questions and we'll tell you exactly which products you're eligible for.</p>
+    </div>
+    <div class="quiz-card">
+      <div class="quiz-progress-bar"><div class="quiz-progress-fill" id="quiz-progress" style="width:20%"></div></div>
+      <div id="quiz-container">
+        <!-- Step 1 -->
+        <div class="quiz-step active-step" id="step1">
+          <div class="quiz-header">
+            <div class="quiz-step-label">Step 1 of 5</div>
+            <div class="quiz-question">What are you looking to do?</div>
+          </div>
+          <div class="quiz-body">
+            <div class="quiz-options">
+              <button class="quiz-opt" onclick="selectOpt(this,'purpose','buy')"><div class="quiz-opt-title">🏠 Buy a Property</div><div class="quiz-opt-sub">Purchase new home or investment</div></button>
+              <button class="quiz-opt" onclick="selectOpt(this,'purpose','refinance')"><div class="quiz-opt-title">🔄 Refinance</div><div class="quiz-opt-sub">Switch lender or release equity</div></button>
+              <button class="quiz-opt" onclick="selectOpt(this,'purpose','asset')"><div class="quiz-opt-title">🚗 Asset Finance</div><div class="quiz-opt-sub">Vehicles or equipment</div></button>
+              <button class="quiz-opt" onclick="selectOpt(this,'purpose','business')"><div class="quiz-opt-title">💼 Business Finance</div><div class="quiz-opt-sub">Working capital or growth</div></button>
+            </div>
+            <div class="quiz-nav">
+              <div></div>
+              <button class="quiz-next" onclick="quizNext(2)">Next →</button>
+            </div>
+          </div>
+        </div>
+        <!-- Step 2 -->
+        <div class="quiz-step" id="step2" style="display:none">
+          <div class="quiz-header">
+            <div class="quiz-step-label">Step 2 of 5</div>
+            <div class="quiz-question">What's your employment situation?</div>
+          </div>
+          <div class="quiz-body">
+            <div class="quiz-options">
+              <button class="quiz-opt" onclick="selectOpt(this,'employment','payg')"><div class="quiz-opt-title">💼 PAYG Employee</div><div class="quiz-opt-sub">Full-time, part-time or casual</div></button>
+              <button class="quiz-opt" onclick="selectOpt(this,'employment','selfemployed')"><div class="quiz-opt-title">🔧 Self-Employed</div><div class="quiz-opt-sub">Tradie, sole trader, ABN holder</div></button>
+              <button class="quiz-opt" onclick="selectOpt(this,'employment','director')"><div class="quiz-opt-title">🏢 Company Director</div><div class="quiz-opt-sub">Company wages or dividends</div></button>
+              <button class="quiz-opt" onclick="selectOpt(this,'employment','investor')"><div class="quiz-opt-title">📊 Investor/Retired</div><div class="quiz-opt-sub">Rental income or investments</div></button>
+            </div>
+            <div class="quiz-nav">
+              <button class="quiz-back" onclick="quizBack(1)">← Back</button>
+              <button class="quiz-next" onclick="quizNext(3)">Next →</button>
+            </div>
+          </div>
+        </div>
+        <!-- Step 3 -->
+        <div class="quiz-step" id="step3" style="display:none">
+          <div class="quiz-header">
+            <div class="quiz-step-label">Step 3 of 5</div>
+            <div class="quiz-question">How long have you been self-employed / in your role?</div>
+          </div>
+          <div class="quiz-body">
+            <div class="quiz-options">
+              <button class="quiz-opt" onclick="selectOpt(this,'duration','lt6m')"><div class="quiz-opt-title">⏱ Under 6 months</div><div class="quiz-opt-sub">New role or business</div></button>
+              <button class="quiz-opt" onclick="selectOpt(this,'duration','6to12m')"><div class="quiz-opt-title">📅 6–12 months</div><div class="quiz-opt-sub">Getting established</div></button>
+              <button class="quiz-opt" onclick="selectOpt(this,'duration','1to2yr')"><div class="quiz-opt-title">📋 1–2 years</div><div class="quiz-opt-sub">Low doc options available</div></button>
+              <button class="quiz-opt" onclick="selectOpt(this,'duration','2yr')"><div class="quiz-opt-title">✅ 2+ years</div><div class="quiz-opt-sub">Full doc options available</div></button>
+            </div>
+            <div class="quiz-nav">
+              <button class="quiz-back" onclick="quizBack(2)">← Back</button>
+              <button class="quiz-next" onclick="quizNext(4)">Next →</button>
+            </div>
+          </div>
+        </div>
+        <!-- Step 4 -->
+        <div class="quiz-step" id="step4" style="display:none">
+          <div class="quiz-header">
+            <div class="quiz-step-label">Step 4 of 5</div>
+            <div class="quiz-question">What's your approximate deposit or equity level?</div>
+          </div>
+          <div class="quiz-body">
+            <div class="quiz-options">
+              <button class="quiz-opt" onclick="selectOpt(this,'deposit','lt5')"><div class="quiz-opt-title">💰 Under 5%</div><div class="quiz-opt-sub">First home buyer or limited savings</div></button>
+              <button class="quiz-opt" onclick="selectOpt(this,'deposit','5to10')"><div class="quiz-opt-title">💰 5–10%</div><div class="quiz-opt-sub">LMI may apply</div></button>
+              <button class="quiz-opt" onclick="selectOpt(this,'deposit','10to20')"><div class="quiz-opt-title">💰 10–20%</div><div class="quiz-opt-sub">Good position, LMI reducing</div></button>
+              <button class="quiz-opt" onclick="selectOpt(this,'deposit','20plus')"><div class="quiz-opt-title">💰 20%+</div><div class="quiz-opt-sub">Strong position, no LMI</div></button>
+            </div>
+            <div class="quiz-nav">
+              <button class="quiz-back" onclick="quizBack(3)">← Back</button>
+              <button class="quiz-next" onclick="quizNext(5)">Next →</button>
+            </div>
+          </div>
+        </div>
+        <!-- Step 5 -->
+        <div class="quiz-step" id="step5" style="display:none">
+          <div class="quiz-header">
+            <div class="quiz-step-label">Step 5 of 5</div>
+            <div class="quiz-question">Any credit issues in the past?</div>
+          </div>
+          <div class="quiz-body">
+            <div class="quiz-options">
+              <button class="quiz-opt" onclick="selectOpt(this,'credit','clean')"><div class="quiz-opt-title">✅ Clean Credit</div><div class="quiz-opt-sub">No defaults or missed payments</div></button>
+              <button class="quiz-opt" onclick="selectOpt(this,'credit','minor')"><div class="quiz-opt-title">⚠️ Minor Issues</div><div class="quiz-opt-sub">Late payments, small defaults</div></button>
+              <button class="quiz-opt" onclick="selectOpt(this,'credit','major')"><div class="quiz-opt-title">❌ Major Issues</div><div class="quiz-opt-sub">Larger defaults or Part IX</div></button>
+              <button class="quiz-opt" onclick="selectOpt(this,'credit','unsure')"><div class="quiz-opt-title">🤔 Not Sure</div><div class="quiz-opt-sub">Haven't checked recently</div></button>
+            </div>
+            <div class="quiz-nav">
+              <button class="quiz-back" onclick="quizBack(4)">← Back</button>
+              <button class="quiz-next" onclick="quizResult()">See My Options →</button>
+            </div>
+          </div>
+        </div>
+        <!-- Result -->
+        <div class="quiz-step" id="stepResult" style="display:none">
+          <div class="quiz-result" id="quizResultContent"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ / Q&A ===== -->
+<section class="qa-section" id="faq">
+  <div class="qa-container">
+    <div class="qa-intro">
+      <div class="section-label" style="justify-content:center">Knowledge Hub</div>
+      <h2 class="section-title">Lending Policy Q&A</h2>
+      <p class="section-sub" style="margin:12px auto 0;text-align:center">Everything you need to know about who can borrow, how much, and at what LVR. <em>Lender-specific policy added as received.</em></p>
+    </div>
+    <div class="qa-tabs">
+      <button class="qa-tab active" onclick="switchQA('general',this)">General</button>
+      <button class="qa-tab" onclick="switchQA('selfemployed',this)">Self-Employed</button>
+      <button class="qa-tab" onclick="switchQA('homeloan',this)">Home Loans</button>
+      <button class="qa-tab" onclick="switchQA('asset',this)">Asset Finance</button>
+      <button class="qa-tab" onclick="switchQA('commercial',this)">Commercial</button>
+      <button class="qa-tab" onclick="switchQA('policy',this)">Lender Policy</button>
+    </div>
+
+    <!-- GENERAL -->
+    <div class="qa-panel active" id="qa-general">
+      <div class="faq-item" onclick="toggleFAQ(this)">
+        <button class="faq-q">What documents do I need to apply for a home loan? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">
+          <strong>PAYG applicants typically need:</strong>
+          <ul><li>Last 2 payslips (within 30 days)</li><li>Last 2 years of tax returns (or group certificates)</li><li>3 months' bank statements</li><li>Photo ID (driver's licence + Medicare card)</li><li>Council rates notice or rental ledger for existing properties</li></ul>
+          <strong>Self-employed applicants:</strong> See the Self-Employed tab for full details. Low doc options require significantly less paperwork.
+        </div></div>
+      </div>
+      <div class="faq-item" onclick="toggleFAQ(this)">
+        <button class="faq-q">How long does loan approval take? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">
+          Pre-approval is typically <strong>24–72 hours</strong> for standard PAYG loans with a complete application. Self-employed, low doc, and non-resident loans can take 5–10 business days. Formal approval (after property valuation) takes an additional 3–7 business days depending on the lender and valuation turnaround. Atish will provide a specific timeline once your application is assessed.
+        </div></div>
+      </div>
+      <div class="faq-item" onclick="toggleFAQ(this)">
+        <button class="faq-q">Do I pay a fee to use Outlook Finance? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">
+          <strong>No fee for standard home loans.</strong> Outlook Finance is paid a commission by the lender when your loan settles. For some specialist or complex lending (no-doc, private lending, SMSF), a broker fee may apply and will be clearly disclosed upfront in your Credit Guide. We are required by law to act in your best interests — your interests always come first.
+        </div></div>
+      </div>
+      <div class="faq-item" onclick="toggleFAQ(this)">
+        <button class="faq-q">What is the minimum credit score required? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">
+          Most mainstream lenders require a <strong>credit score above 600</strong> and prefer 650+. Specialist and non-conforming lenders can accept scores from <strong>400–550</strong> with adverse history, depending on LVR and security. Private lenders can accommodate lower scores depending on property and LVR. We run a soft credit check first so there's no impact on your score.
+        </div></div>
+      </div>
+      <div class="faq-item" onclick="toggleFAQ(this)">
+        <button class="faq-q">Can I borrow 100% of the property value? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">
+          <strong>Generally no</strong> — standard lenders require a minimum 5% genuine savings deposit plus costs (stamp duty, legals). However, some options exist:<ul><li><strong>Guarantor loans</strong> — family member uses their property as security, enabling 100%+ LVR</li><li><strong>First Home Guarantee Scheme</strong> — eligible first home buyers can borrow with 5% deposit, no LMI</li><li><strong>Bridging finance</strong> — for existing homeowners buying before selling</li></ul>Speak to Atish to explore the right option for your situation.
+        </div></div>
+      </div>
+    </div>
+
+    <!-- SELF EMPLOYED -->
+    <div class="qa-panel" id="qa-selfemployed">
+      <div class="faq-item" onclick="toggleFAQ(this)">
+        <button class="faq-q">I'm a tradie with a new ABN — can I still get a home loan? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">
+          <strong>Yes, in some cases.</strong> Under 12 months ABN, mainstream lenders are very difficult. However, specialist lenders offer options from <strong>6 months ABN</strong> if you can demonstrate industry experience (e.g., previously PAYG in the same trade). The maximum LVR under 12 months is typically <strong>70–75%</strong>. With <strong>1–2 years ABN</strong>, most specialist lenders accept your application with 1 year's financials or a BAS statement as evidence of income.
+        </div></div>
+      </div>
+      <div class="faq-item" onclick="toggleFAQ(this)">
+        <button class="faq-q">What is a low doc loan and who qualifies? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">
+          A <strong>low doc (low documentation) loan</strong> is designed for self-employed borrowers who can't provide full financials. Instead of 2 years of tax returns and financials, you typically provide one of:
+          <ul><li><strong>Accountant's letter</strong> verifying income</li><li><strong>BAS statements</strong> (6–12 months)</li><li><strong>Business bank statements</strong> (6–12 months)</li><li><strong>Self-certification of income</strong> (fewer lenders, higher LVR restrictions)</li></ul>
+          <strong>Requirements:</strong> Min. 2 years ABN (1 year with some lenders), max LVR typically 80% (some up to 85% with LMI). Rates are 0.5–1.5% higher than full doc.
+        </div></div>
+      </div>
+      <div class="faq-item" onclick="toggleFAQ(this)">
+        <button class="faq-q">My income fluctuates — how do lenders assess that? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">
+          Lenders typically average your income over <strong>2 years</strong>. If Year 2 is lower than Year 1, many lenders will use the <strong>lower year</strong>. If Year 2 is higher, some lenders will use the average. Key strategies include:<ul><li>Using a lender who averages or uses the most recent year</li><li>Adding back allowable deductions (depreciation, interest, super above 9.5%)</li><li>Using alternative income evidence like BAS showing GST turnover</li></ul>Atish specialises in packaging self-employed income correctly for maximum borrowing power.
+        </div></div>
+      </div>
+      <div class="faq-item" onclick="toggleFAQ(this)">
+        <button class="faq-q">What is the maximum LVR for self-employed borrowers? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">
+          <table class="policy-table">
+            <thead><tr><th>Documentation</th><th>Max LVR</th><th>LMI Available</th></tr></thead>
+            <tbody>
+              <tr><td>Full doc (2yr tax returns)</td><td><span class="pill pill-green">90% with LMI</span></td><td>Yes</td></tr>
+              <tr><td>Low doc (BAS/Accountant)</td><td><span class="pill pill-navy">80%</span></td><td>Some lenders</td></tr>
+              <tr><td>Alt doc (bank statements)</td><td><span class="pill pill-amber">75–80%</span></td><td>No</td></tr>
+              <tr><td>No doc (commercial property)</td><td><span class="pill pill-amber">65–70%</span></td><td>No</td></tr>
+            </tbody>
+          </table>
+          <p style="margin-top:12px;font-size:13px">LVRs may vary by lender and property location (metro vs regional). Call us on <strong>1300 432 961</strong> for the latest policy.</p>
+        </div></div>
+      </div>
+    </div>
+
+    <!-- HOME LOANS -->
+    <div class="qa-panel" id="qa-homeloan">
+      <div class="faq-item" onclick="toggleFAQ(this)">
+        <button class="faq-q">What is the maximum LVR for home loans? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">
+          <table class="policy-table">
+            <thead><tr><th>Loan Type</th><th>Max LVR</th><th>Notes</th></tr></thead>
+            <tbody>
+              <tr><td>Owner-occupied P&I</td><td><span class="pill pill-green">95% (LMI req.)</span></td><td>5% genuine savings</td></tr>
+              <tr><td>Investment P&I</td><td><span class="pill pill-green">90% (LMI req.)</span></td><td>Some lenders 95%</td></tr>
+              <tr><td>Interest only (OO)</td><td><span class="pill pill-navy">80%</span></td><td>APRA restrictions apply</td></tr>
+              <tr><td>Interest only (Invest)</td><td><span class="pill pill-navy">90%</span></td><td>With LMI</td></tr>
+              <tr><td>SMSF residential</td><td><span class="pill pill-amber">70–80%</span></td><td>Lender specific</td></tr>
+              <tr><td>Non-resident</td><td><span class="pill pill-amber">60–70%</span></td><td>FIRB approval required</td></tr>
+            </tbody>
+          </table>
+        </div></div>
+      </div>
+      <div class="faq-item" onclick="toggleFAQ(this)">
+        <button class="faq-q">What is a comparison rate and why does it matter? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">
+          A comparison rate includes the interest rate <strong>plus most fees and charges</strong>, expressed as a single percentage. It's calculated on a standardised $150,000 loan over 25 years (per the NCCP Act). A loan advertised at <strong>5.74%</strong> with fees might have a comparison rate of <strong>6.09%</strong> — meaning the true cost is higher. Always compare the comparison rate rather than the headline rate. Use our <a href="#calculators" style="color:var(--gold)">Comparison Rate Calculator</a> to compare any two loans.
+        </div></div>
+      </div>
+      <div class="faq-item" onclick="toggleFAQ(this)">
+        <button class="faq-q">First Home Buyer — what concessions am I eligible for in NSW? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">
+          <strong>NSW First Home Buyer Benefits (2024–25):</strong>
+          <ul><li><strong>Stamp Duty Exemption:</strong> Full exemption on homes up to $800,000; partial concession $800K–$1M</li><li><strong>First Home Guarantee (FHBG):</strong> 5% deposit, no LMI, backed by government — 35,000 places per year</li><li><strong>First Home Super Saver Scheme (FHSS):</strong> Withdraw up to $50,000 in voluntary super contributions for deposit</li><li><strong>NSW First Home Owner Grant:</strong> $10,000 for new builds under $750,000</li></ul>
+          Use our <a href="#calculators" style="color:var(--gold)">Stamp Duty Calculator</a> to check your exact savings. Conditions apply — speak to Atish for eligibility.
+        </div></div>
+      </div>
+    </div>
+
+    <!-- ASSET FINANCE -->
+    <div class="qa-panel" id="qa-asset">
+      <div class="faq-item" onclick="toggleFAQ(this)">
+        <button class="faq-q">Can I get a car loan without providing financials? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">
+          <strong>Yes.</strong> For assets under <strong>$150,000</strong>, we offer a no-financials product requiring only:<ul><li>Current driver's licence</li><li>Medicare card</li><li>3–6 months bank statements (some lenders)</li><li>ABN registration (for business use assets)</li></ul>
+          Approval can be same-day. 100% of the asset value is funded — no deposit required in most cases. This covers cars, utes, vans, motorbikes, and light commercial vehicles. For assets <strong>over $150,000</strong>, financial statements or tax returns are typically required.
+        </div></div>
+      </div>
+      <div class="faq-item" onclick="toggleFAQ(this)">
+        <button class="faq-q">What's the difference between chattel mortgage, finance lease, and hire purchase? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">
+          <table class="policy-table">
+            <thead><tr><th>Product</th><th>You Own Asset?</th><th>GST on Purchase?</th><th>Best For</th></tr></thead>
+            <tbody>
+              <tr><td>Chattel Mortgage</td><td>Yes (from day 1)</td><td>Claim upfront</td><td>GST-registered ABN holders</td></tr>
+              <tr><td>Finance Lease</td><td>No (lender owns)</td><td>Claim on each payment</td><td>Businesses wanting off-balance-sheet</td></tr>
+              <tr><td>Hire Purchase</td><td>At end of term</td><td>Claim on each payment</td><td>Businesses building equity</td></tr>
+              <tr><td>Consumer Loan</td><td>Yes</td><td>N/A</td><td>Personal use vehicles</td></tr>
+            </tbody>
+          </table>
+          <p style="margin-top:10px;font-size:13px">Always consult your accountant for tax treatment. Atish can structure the loan to maximise your tax position.</p>
+        </div></div>
+      </div>
+      <div class="faq-item" onclick="toggleFAQ(this)">
+        <button class="faq-q">What assets can I finance? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">
+          We finance a wide range of assets including: cars, utes, vans, trucks, motorbikes, caravans, boats, trailers, excavators, forklifts, earthmoving equipment, solar panels, medical equipment, IT equipment, restaurant/café equipment, and more. Assets can be <strong>new or used</strong>. For older/used assets, age restrictions may apply (typically under 15 years old at end of term).
+        </div></div>
+      </div>
+    </div>
+
+    <!-- COMMERCIAL -->
+    <div class="qa-panel" id="qa-commercial">
+      <div class="faq-item" onclick="toggleFAQ(this)">
+        <button class="faq-q">What is a no-doc commercial loan and who is it for? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">
+          A <strong>no-doc commercial loan</strong> (also called a low-doc commercial) is based primarily on the <strong>security property</strong> rather than the borrower's income. Approval is based on property value, location, and LVR — not tax returns or financials. Ideal for:<ul><li>Property investors with complex income structures</li><li>Business owners with strong assets but irregular income</li><li>Borrowers who've recently changed businesses</li><li>SMSF trustees</li></ul>
+          Maximum LVR is typically <strong>65–70%</strong>. Rates are higher than full-doc (usually 7–9% p.a.). Available for commercial, industrial, retail, and mixed-use properties.
+        </div></div>
+      </div>
+      <div class="faq-item" onclick="toggleFAQ(this)">
+        <button class="faq-q">What is a Lease Doc loan? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">
+          A <strong>Lease Doc loan</strong> is a commercial property loan where serviceability is assessed based on the property's <strong>rental income</strong> rather than the borrower's personal income. Requirements typically include:<ul><li>Executed commercial lease agreement with at least 12 months remaining</li><li>Rent must cover 100–125% of the interest repayment (DSCR)</li><li>Max LVR 65–70%</li><li>Suitable for commercial, retail, and industrial property</li></ul>
+          This is perfect for SMSF trustees, foreign investors, and high-net-worth individuals. <a href="#contact" style="color:var(--gold)">Contact Atish</a> to discuss your specific property.
+        </div></div>
+      </div>
+    </div>
+
+    <!-- LENDER POLICY -->
+    <div class="qa-panel" id="qa-policy">
+
+      <!-- FULL DOC -->
+      <div class="faq-item" onclick="toggleFAQ(this)">
+        <button class="faq-q">Full Doc — Who qualifies and what are the LVR limits? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">
+          Full documentation loans are available to PAYG employees and self-employed borrowers with complete income evidence.
+          <table class="policy-table" style="margin-top:12px">
+            <thead><tr><th>Borrower Type</th><th>Prime Eligibility</th><th>Max LVR</th><th>Key Requirement</th></tr></thead>
+            <tbody>
+              <tr><td>PAYG Full-Time</td><td><span class="pill pill-green">Yes</span></td><td>95% (with LMI)</td><td>Min. 6 months current employer or 12 months same industry</td></tr>
+              <tr><td>PAYG Contract</td><td><span class="pill pill-green">Yes</span></td><td>95% (with LMI)</td><td>Min. 12 months regular ongoing contract work</td></tr>
+              <tr><td>PAYG Casual/Part-Time</td><td><span class="pill pill-green">Yes</span></td><td>90%</td><td>Min. 12 months current position; 80% of income used</td></tr>
+              <tr><td>Self-Employed (2yr full doc)</td><td><span class="pill pill-green">Yes</span></td><td>95% (with LMI)</td><td>2 yrs tax returns, financials &amp; ATO notices; 1yr option available to 80% LVR</td></tr>
+              <tr><td>Near Prime / Adverse Credit</td><td><span class="pill pill-amber">Specialist required</span></td><td>80%</td><td>Unlimited paid defaults &gt;$1,000 registered &gt;24 months; ATO debt consolidation available</td></tr>
+            </tbody>
+          </table>
+          <strong>Income used for servicing:</strong> 100% of full-time salary; 80% of casual income (min. 12 months); rental income shaded at 90% gross; foreign income at 90% after currency conversion discount.
+        </div></div>
+      </div>
+
+      <!-- ALT DOC / LOW DOC -->
+      <div class="faq-item" onclick="toggleFAQ(this)">
+        <button class="faq-q">Alt Doc / Low Doc — Self-employed without full financials <span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">
+          Alternative documentation loans allow self-employed borrowers to verify income with less paperwork than a standard full doc application.
+          <table class="policy-table" style="margin-top:12px">
+            <thead><tr><th>Criteria</th><th>Prime Alt Doc</th><th>Near Prime Alt Doc</th></tr></thead>
+            <tbody>
+              <tr><td>Min. ABN</td><td>2 years active</td><td>1 year active</td></tr>
+              <tr><td>GST Registration</td><td>Min. 12 months (if turnover &gt;$75K)</td><td>Min. 1 day (if turnover &gt;$75K)</td></tr>
+              <tr><td>Max LVR</td><td>80%</td><td>80%</td></tr>
+              <tr><td>Income Evidence (ONE of)</td><td colspan="2">Accountant declaration OR 6-month BAS OR 3-month business bank statements</td></tr>
+              <tr><td>Credit History</td><td>Minor paid defaults considered</td><td>Unlimited defaults &gt;$1K (paid, registered &gt;24 months)</td></tr>
+              <tr><td>ATO Debt Consolidation</td><td>Not accepted</td><td>Accepted</td></tr>
+              <tr><td>Cash Out</td><td>Unlimited</td><td>Unlimited</td></tr>
+            </tbody>
+          </table>
+          <strong>Note:</strong> Businesses with turnover under $75,000 are not required to be GST-registered — income must be supported by 3 months business bank statements. After 12 months of clean repayment history and income verification, alt doc loans can typically convert to full doc at a lower rate.
+        </div></div>
+      </div>
+
+      <!-- NON-RESIDENT -->
+      <div class="faq-item" onclick="toggleFAQ(this)">
+        <button class="faq-q">Non-Residents &amp; Expats — Can they borrow in Australia? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">
+          <table class="policy-table">
+            <thead><tr><th>Borrower Type</th><th>Max LVR</th><th>Max Loan</th><th>Income</th></tr></thead>
+            <tbody>
+              <tr><td>Australian Expat (income in AUD or acceptable foreign currency)</td><td><span class="pill pill-green">80%</span></td><td>Up to $15M</td><td>Full doc; AUS/NZ/CN/HK/SG/UK/US income accepted</td></tr>
+              <tr><td>Non-Resident (visa holder — 188B/888B, 188C/888C)</td><td><span class="pill pill-navy">70–80%</span></td><td>$3M at 80%; $10M at 60%</td><td>Full or alt doc; income converted to AUD less 10%</td></tr>
+              <tr><td>Non-Resident (non-Australian sourced income)</td><td><span class="pill pill-navy">80%</span></td><td>Up to $15M</td><td>Full doc or alt doc; 24 accepted countries</td></tr>
+            </tbody>
+          </table>
+          <strong>Key requirements for non-residents:</strong> FIRB approval (or FIRB exemption evidence), certified passport + ID card, personal credit report from country of residence, and monthly repayment by direct debit. Income from China: max USD $50,000 p.a. net offshore income unless transfer restriction exemption is demonstrated. Acceptable countries include Australia, China, Hong Kong, Singapore, UK, USA, Japan, UAE, South Korea, and others — speak to Atish for the full list.
+        </div></div>
+      </div>
+
+      <!-- SMSF -->
+      <div class="faq-item" onclick="toggleFAQ(this)">
+        <button class="faq-q">SMSF Lending — Borrowing through a Self-Managed Super Fund <span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">
+          SMSF loans are available for residential and commercial investment property. Key policy parameters:
+          <table class="policy-table" style="margin-top:12px">
+            <thead><tr><th>Parameter</th><th>Residential SMSF</th><th>Commercial SMSF</th></tr></thead>
+            <tbody>
+              <tr><td>Max LVR</td><td>80%</td><td>80%</td></tr>
+              <tr><td>Max Loan Amount</td><td>$3,000,000</td><td>$3,000,000</td></tr>
+              <tr><td>Loan Term</td><td>30 years (5 yrs IO)</td><td>30 years (5 yrs IO)</td></tr>
+              <tr><td>Min ABN</td><td>1 day (SMSF &amp; Bare Trust)</td><td>1 day (SMSF &amp; Bare Trust)</td></tr>
+              <tr><td>Members Business ABN</td><td>Min. 2 years</td><td>Min. 2 years</td></tr>
+              <tr><td>Max SMSF Members</td><td>Up to 6</td><td>Up to 6</td></tr>
+              <tr><td>Trustee Type</td><td>Corporate or Individual (min. 2 for individual)</td><td>Corporate or Individual</td></tr>
+              <tr><td>Liquidity / Net Asset Test</td><td>Not required</td><td>Not required</td></tr>
+              <tr><td>Rental Income Used</td><td>80% of gross rental</td><td>65% of gross commercial rental</td></tr>
+              <tr><td>Simple Refinance</td><td>Available (12 month clean history + lower repayment + dollar-for-dollar)</td><td>Available</td></tr>
+            </tbody>
+          </table>
+          <strong>Serviceability note:</strong> Mandatory superannuation contributions (current SG rate) count toward servicing over a 2-year verified period. Minimum SMSF net tangible assets of $150,000 required before the transaction. Personal guarantees from all SMSF beneficiaries required. SMSF must not invest in property occupied by a beneficiary or related party.
+        </div></div>
+      </div>
+
+      <!-- COMMERCIAL -->
+      <div class="faq-item" onclick="toggleFAQ(this)">
+        <button class="faq-q">Commercial Property — Full Doc, Alt Doc &amp; Lease Doc policy <span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">
+          <table class="policy-table">
+            <thead><tr><th>Product Type</th><th>Max LVR</th><th>Min Loan</th><th>Max Loan</th><th>Income Evidence</th></tr></thead>
+            <tbody>
+              <tr><td>Full Doc (OO or Investment)</td><td><span class="pill pill-green">80%</span></td><td>$250,000</td><td>$3M (80% LVR); up to $10M exposure</td><td>2 yrs financials &amp; tax returns (or 1 yr option)</td></tr>
+              <tr><td>Alt Doc (OO or Investment)</td><td><span class="pill pill-navy">80%</span></td><td>$250,000</td><td>$3M (80% LVR); up to $10M exposure</td><td>Accountant letter OR 6-month BAS OR 6-month bank statements</td></tr>
+              <tr><td>Lease Doc (Investment only)</td><td><span class="pill pill-amber">70%</span></td><td>$100,000</td><td>$3M (70% LVR); up to $10M exposure</td><td>Current lease agreement (1.25x interest coverage)</td></tr>
+              <tr><td>Short-Term / No-Income (company)</td><td><span class="pill pill-amber">65–70%</span></td><td>$250,000</td><td>Up to $10M</td><td>Borrower declaration &amp; exit strategy only</td></tr>
+            </tbody>
+          </table>
+          <strong>Standard commercial securities accepted:</strong> offices, retail, industrial warehouses, factories, professional/medical suites, residential, residential unit blocks (single title), mixed use, shopping centres.<br><br>
+          <strong>Specialised securities (case by case):</strong> childcare centres, boarding houses, hotels/motels/pubs, serviced apartments &gt;50m², storage units &gt;50m², car parks, car washes, fast food franchise premises.<br><br>
+          <strong>No annual review</strong> required on full doc, alt doc and lease doc commercial loans. Unlimited cash out available.
+        </div></div>
+      </div>
+
+      <!-- BRIDGING -->
+      <div class="faq-item" onclick="toggleFAQ(this)">
+        <button class="faq-q">Bridging &amp; Construction Loans — key policy points <span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">
+          <strong>Bridging Loans</strong> — available to full doc and alt doc borrowers buying before selling:
+          <ul>
+            <li>Min. loan $250,000; max. loan $15M</li>
+            <li>Peak debt: up to $2M at 80% LVR; up to $5M at 70% LVR</li>
+            <li>End debt: up to 80% LVR (subject to loan size &amp; product parameters)</li>
+            <li>Bridging period: 6–12 months; total loan term up to 30 years</li>
+            <li>No repayments required during the bridging period — interest is budgeted and retained</li>
+            <li>Rental income from the property being sold is excluded from servicing</li>
+          </ul>
+          <strong>Construction Loans</strong> — available to full doc, alt doc, expat and non-resident borrowers:
+          <ul>
+            <li>Min. loan $200,000; max. loan $15M</li>
+            <li>Resident/expat: up to 80% LVR; non-resident: up to 70% LVR</li>
+            <li>Interest only during construction; reverts to P&amp;I (or IO up to 5 yrs) after completion</li>
+            <li>Construction must complete within 12 months of settlement</li>
+            <li>Requires fixed-price building contract dated within 12 months</li>
+            <li>Maximum 2 residential dwellings on one title; no development components accepted</li>
+          </ul>
+        </div></div>
+      </div>
+
+      <!-- CREDIT HISTORY / ACCEPTABLE APPLICANTS -->
+      <div class="faq-item" onclick="toggleFAQ(this)">
+        <button class="faq-q">Credit Issues &amp; Acceptable Applicant Types <span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">
+          <table class="policy-table">
+            <thead><tr><th>Credit Situation</th><th>Prime Eligible?</th><th>Near Prime?</th><th>Max LVR</th></tr></thead>
+            <tbody>
+              <tr><td>Clean credit history</td><td><span class="pill pill-green">Yes</span></td><td>Yes</td><td>95% (full doc with LMI)</td></tr>
+              <tr><td>Paid defaults ≤ $500</td><td><span class="pill pill-green">Considered</span></td><td>Yes</td><td>95% prime / 80% near prime</td></tr>
+              <tr><td>Unlimited defaults ≤ $1,000 (paid or unpaid)</td><td><span class="pill pill-amber">No</span></td><td>Yes</td><td>80%</td></tr>
+              <tr><td>Unlimited paid defaults &gt;$1,000 (registered &gt;24 months)</td><td><span class="pill pill-amber">No</span></td><td>Yes</td><td>80%</td></tr>
+              <tr><td>Max 1 month arrears in last 6 months</td><td><span class="pill pill-amber">Case by case</span></td><td>Yes</td><td>80%</td></tr>
+              <tr><td>ATO debt (needs consolidation)</td><td><span class="pill pill-amber">No</span></td><td>Yes</td><td>80%</td></tr>
+              <tr><td>Bankrupt (discharged &lt;2 years)</td><td><span class="pill pill-amber">No</span></td><td>No</td><td>N/A</td></tr>
+            </tbody>
+          </table>
+          <strong>Acceptable applicant types:</strong> Australian citizens, permanent residents, NZ citizens, temporary residents (eligible visa), non-residents (accepted countries), individual, company (with ACN + director guarantee), discretionary/unit/family trusts, SMSF (corporate or min. 2 individual trustees).<br><br>
+          <strong>Not acceptable:</strong> minors, bankrupts discharged &lt;2 years, companies with disqualified directors, owner-builders, property developers (unless refinancing own home), superannuation funds as security providers, politically exposed persons.
+        </div></div>
+      </div>
+
+      <!-- ACCEPTABLE SECURITY -->
+      <div class="faq-item" onclick="toggleFAQ(this)">
+        <button class="faq-q">Acceptable &amp; Unacceptable Property Types <span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">
+          <strong>Acceptable residential securities:</strong> houses, townhouses, units/apartments (min. 40sqm internal), villas, vacant land (construction loan only).<br><br>
+          <strong>Apartment size rules:</strong>
+          <table class="policy-table" style="margin-top:8px;margin-bottom:12px">
+            <thead><tr><th>Size</th><th>Standard Resident Max LVR</th><th>High Density Unit Max LVR</th></tr></thead>
+            <tbody>
+              <tr><td>Under 40sqm</td><td><span class="pill pill-amber">Not acceptable</span></td><td>Not acceptable</td></tr>
+              <tr><td>40–50sqm (internal)</td><td>60%</td><td>50–60%</td></tr>
+              <tr><td>50sqm+ (internal)</td><td>Standard LVR</td><td>70% (≤70% LVR cap for high density)</td></tr>
+            </tbody>
+          </table>
+          <strong>Not acceptable as security:</strong> studio/bed-sitter/serviced apartments, dual key apartments, properties under management agreements, rural income-producing properties, non-compliant external cladding, boarding houses/hostels, retirement village / aged care units, properties &lt;1:100 flood zone, contaminated land, partially completed dwellings, properties without legal street address, properties with extended selling period &gt;6 months, properties &lt;10% residential improvement value, strata units under 40sqm, rural residential &gt;10 hectares.<br><br>
+          <strong>Acceptable title types:</strong> Torrens, Strata, Community, Old Systems Title, Crown Leases (incl. ACT Leases).
+        </div></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== BLOG ===== -->
+<section class="blog-section" id="blog">
+  <div class="section-inner">
+    <div class="section-header-row">
+      <div>
+        <div class="section-label">Finance Focus</div>
+        <h2 class="section-title">Latest from Our Blog</h2>
+        <p class="section-sub">Expert insights for Western Sydney borrowers — updated monthly.</p>
+      </div>
+      <a class="btn-apply" href="#" style="white-space:nowrap;padding:12px 24px;display:inline-block">All Articles →</a>
+    </div>
+    <div class="blog-grid">
+      <div class="blog-card">
+        <div class="blog-thumb">
+          <div class="blog-thumb-inner">
+            <div class="blog-thumb-emoji">🏠</div>
+            <div class="blog-thumb-title">First Home Buyer Guide 2025</div>
+          </div>
+          <div class="blog-thumb-bar"></div>
+        </div>
+        <div class="blog-body">
+          <div class="blog-cat">First Home Buyers</div>
+          <div class="blog-title">The Complete First Home Buyer Guide for Western Sydney 2025</div>
+          <div class="blog-excerpt">Everything you need to know — stamp duty exemptions, government grants, borrowing power, and step-by-step from saving to settlement.</div>
+          <div class="blog-calc-embed">
+            <div>
+              <span>📊 <strong>Try it now:</strong></span><br>
+              <span style="font-size:12px">How much stamp duty will you pay?</span>
+            </div>
+            <a class="blog-calc-link" href="#calculators" onclick="setTimeout(()=>{switchCalc('stamp',document.querySelectorAll('.calc-tab')[2])},300)">Stamp Duty Calc →</a>
+          </div>
+          <div class="blog-meta">
+            <span>March 2025</span>
+            <span class="blog-tag">8 min read</span>
+          </div>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-thumb">
+          <div class="blog-thumb-inner">
+            <div class="blog-thumb-emoji">🔧</div>
+            <div class="blog-thumb-title">Low Doc Loans for Tradies</div>
+          </div>
+          <div class="blog-thumb-bar"></div>
+        </div>
+        <div class="blog-body">
+          <div class="blog-cat">Self-Employed</div>
+          <div class="blog-title">Low Doc Home Loans for Tradies: What the Banks Won't Tell You</div>
+          <div class="blog-excerpt">Banks decline self-employed borrowers every day — but there are 15+ lenders who specialise in exactly your situation. Here's how to navigate it.</div>
+          <div class="blog-calc-embed">
+            <div>
+              <span>💪 <strong>Check your power:</strong></span><br>
+              <span style="font-size:12px">How much can a tradie borrow?</span>
+            </div>
+            <a class="blog-calc-link" href="#calculators" onclick="setTimeout(()=>{switchCalc('borrow',document.querySelectorAll('.calc-tab')[1])},300)">Borrowing Calc →</a>
+          </div>
+          <div class="blog-meta">
+            <span>February 2025</span>
+            <span class="blog-tag">6 min read</span>
+          </div>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-thumb">
+          <div class="blog-thumb-inner">
+            <div class="blog-thumb-emoji">🔄</div>
+            <div class="blog-thumb-title">Refinance & Save Thousands</div>
+          </div>
+          <div class="blog-thumb-bar"></div>
+        </div>
+        <div class="blog-body">
+          <div class="blog-cat">Refinancing</div>
+          <div class="blog-title">Refinancing from a Specialist Lender? Read This First.</div>
+          <div class="blog-excerpt">Tens of thousands of Australians are paying too much with specialist and non-bank lenders. Here's how to refinance and save $300–$600 per month.</div>
+          <div class="blog-calc-embed">
+            <div>
+              <span>💰 <strong>See your savings:</strong></span><br>
+              <span style="font-size:12px">Compare your current vs new rate</span>
+            </div>
+            <a class="blog-calc-link" href="#calculators" onclick="setTimeout(()=>{switchCalc('comparison',document.querySelectorAll('.calc-tab')[4])},300)">Comparison Calc →</a>
+          </div>
+          <div class="blog-meta">
+            <span>January 2025</span>
+            <span class="blog-tag">5 min read</span>
+          </div>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-thumb">
+          <div class="blog-thumb-inner">
+            <div class="blog-thumb-emoji">🚗</div>
+            <div class="blog-thumb-title">No-Financials Asset Finance</div>
+          </div>
+          <div class="blog-thumb-bar"></div>
+        </div>
+        <div class="blog-body">
+          <div class="blog-cat">Asset Finance</div>
+          <div class="blog-title">Get a Work Ute with Just Your Licence and Medicare Card</div>
+          <div class="blog-excerpt">No tax returns. No bank statements (in most cases). Just two pieces of ID and you can drive away in your new work vehicle today.</div>
+          <div class="blog-calc-embed">
+            <div>
+              <span>🚗 <strong>Estimate payments:</strong></span><br>
+              <span style="font-size:12px">Asset finance repayment calc</span>
+            </div>
+            <a class="blog-calc-link" href="#calculators" onclick="setTimeout(()=>{switchCalc('repayment',document.querySelectorAll('.calc-tab')[0])},300)">Repayment Calc →</a>
+          </div>
+          <div class="blog-meta">
+            <span>December 2024</span>
+            <span class="blog-tag">4 min read</span>
+          </div>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-thumb">
+          <div class="blog-thumb-inner">
+            <div class="blog-thumb-emoji">📊</div>
+            <div class="blog-thumb-title">LVR & LMI Explained</div>
+          </div>
+          <div class="blog-thumb-bar"></div>
+        </div>
+        <div class="blog-body">
+          <div class="blog-cat">Education</div>
+          <div class="blog-title">LVR and LMI Explained: How Much Do You Really Need to Buy?</div>
+          <div class="blog-excerpt">Understanding loan-to-value ratio and lender's mortgage insurance is the key to knowing exactly how much deposit you need — and when LMI is worth paying.</div>
+          <div class="blog-calc-embed">
+            <div>
+              <span>📐 <strong>Calculate yours:</strong></span><br>
+              <span style="font-size:12px">LVR & LMI calculator</span>
+            </div>
+            <a class="blog-calc-link" href="#calculators" onclick="setTimeout(()=>{switchCalc('lvr',document.querySelectorAll('.calc-tab')[3])},300)">LVR Calc →</a>
+          </div>
+          <div class="blog-meta">
+            <span>November 2024</span>
+            <span class="blog-tag">7 min read</span>
+          </div>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-thumb">
+          <div class="blog-thumb-inner">
+            <div class="blog-thumb-emoji">🏢</div>
+            <div class="blog-thumb-title">Commercial Property Finance</div>
+          </div>
+          <div class="blog-thumb-bar"></div>
+        </div>
+        <div class="blog-body">
+          <div class="blog-cat">Commercial</div>
+          <div class="blog-title">How to Finance Commercial Property with Minimal Paperwork in 2025</div>
+          <div class="blog-excerpt">No-doc and lease-doc commercial loans explained — ideal for investors, SMSF trustees, and business owners who want to own their premises.</div>
+          <div class="blog-calc-embed">
+            <div>
+              <span>🏦 <strong>Check your LVR:</strong></span><br>
+              <span style="font-size:12px">Commercial LVR analysis</span>
+            </div>
+            <a class="blog-calc-link" href="#calculators" onclick="setTimeout(()=>{switchCalc('lvr',document.querySelectorAll('.calc-tab')[3])},300)">LVR Calc →</a>
+          </div>
+          <div class="blog-meta">
+            <span>October 2024</span>
+            <span class="blog-tag">9 min read</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="blog-cta">
+      <a class="btn-primary" href="#">View All Articles in Finance Focus →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY CHOOSE US ===== -->
+<section class="why-section">
+  <div class="section-inner">
+    <div class="why-grid">
+      <div class="why-text">
+        <div class="section-label">Why Outlook Finance</div>
+        <h2 class="section-title section-title-white">We Find Finance<br>When Banks Say No.</h2>
+        <p class="section-sub">Based in Bankstown, we specialise in complex, non-standard, and specialist lending. We don't just send applications to the same two banks — we work across a broad panel of specialist and mainstream lenders to find the right fit for your situation.</p>
+        <div class="accreditations">
+          <div class="accred-badge">🏛 ACL 418711</div>
+          <div class="accred-badge">📋 MFAA Member</div>
+          <div class="accred-badge">🔒 ASIC Regulated</div>
+          <div class="accred-badge">💼 ABN 73 132 561 874</div>
+          <div class="accred-badge">🏦 Broad Lender Panel</div>
+        </div>
+      </div>
+      <div class="why-features">
+        <div class="why-item">
+          <div class="why-icon">⚡</div>
+          <div class="why-title">Fast Pre-Approval</div>
+          <div class="why-desc">PAYG approvals in as little as 24 hours. Self-employed within 3–5 business days.</div>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">🎯</div>
+          <div class="why-title">Specialist Lending</div>
+          <div class="why-desc">Low doc, no doc, non-resident, SMSF, adverse credit. We go where banks don't.</div>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">💰</div>
+          <div class="why-title">Broad Lender Access</div>
+          <div class="why-desc">Mainstream, non-bank, specialist and private lenders. Best rate for your situation.</div>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">🏠</div>
+          <div class="why-title">Western Sydney Experts</div>
+          <div class="why-desc">We know the market — from Bankstown to Penrith, Parramatta to Liverpool.</div>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">🛡️</div>
+          <div class="why-title">Best Interest Duty</div>
+          <div class="why-desc">Legally obligated to act in your best interests. No hidden commissions.</div>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">📞</div>
+          <div class="why-title">Atish Answers</div>
+          <div class="why-desc">Speak directly to your broker — not a call centre. 0481 712 907.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="contact-section" id="contact">
+  <div class="section-inner">
+    <div class="section-header-row">
+      <div>
+        <div class="section-label">Get In Touch</div>
+        <h2 class="section-title">Book a Free Consultation</h2>
+        <p class="section-sub">No obligation. We'll assess your situation and find the right loan for you.</p>
+      </div>
+    </div>
+    <div class="contact-grid">
+      <div>
+        <div class="contact-info-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div class="contact-label">Office Address</div>
+            <div class="contact-value">Level 2, 300 Chapel Road<br>Bankstown NSW 2200</div>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <div class="contact-label">Phone</div>
+            <div class="contact-value"><a href="tel:1300432961">1300 432 961</a></div>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-icon">📱</div>
+          <div>
+            <div class="contact-label">Mobile (Atish)</div>
+            <div class="contact-value"><a href="tel:0481712907">0481 712 907</a></div>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <div class="contact-label">Email</div>
+            <div class="contact-value"><a href="/cdn-cgi/l/email-protection#96f7e2ffe5fed6f9e3e2faf9f9fdf0fff8f7f8f5f3b8f5f9fbb8f7e3"><span class="__cf_email__" data-cfemail="c8a9bca1bba088a7bdbca4a7a7a3aea1a6a9a6abade6aba7a5e6a9bd">[email&#160;protected]</span></a></div>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-icon">⏰</div>
+          <div>
+            <div class="contact-label">Hours</div>
+            <div class="contact-value">Mon–Fri: 9am–6pm<br>Sat: 10am–3pm (by appointment)</div>
+          </div>
+        </div>
+        <div style="margin-top:20px;padding:20px;background:var(--white);border-radius:var(--radius);border:1px solid var(--border)">
+          <div style="font-size:13px;color:var(--text-muted);margin-bottom:12px">🔗 <strong>Quick Links</strong></div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px">
+            <a href="#calculators" style="padding:6px 14px;background:var(--gold-pale);color:var(--navy);border-radius:100px;font-size:12px;font-weight:600">Calculators</a>
+            <a href="#quiz" style="padding:6px 14px;background:var(--gold-pale);color:var(--navy);border-radius:100px;font-size:12px;font-weight:600">Eligibility Quiz</a>
+            <a href="#faq" style="padding:6px 14px;background:var(--gold-pale);color:var(--navy);border-radius:100px;font-size:12px;font-weight:600">FAQ / Q&A</a>
+            <a href="https://outlookfinance.com.au/target-market-determinations/" style="padding:6px 14px;background:var(--gold-pale);color:var(--navy);border-radius:100px;font-size:12px;font-weight:600">TMD</a>
+            <a href="https://outlookfinance.com.au/privacy-policy/" style="padding:6px 14px;background:var(--gold-pale);color:var(--navy);border-radius:100px;font-size:12px;font-weight:600">Privacy Policy</a>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-card">
+        <div style="font-family:'Playfair Display',serif;font-size:22px;color:var(--navy);margin-bottom:24px;font-weight:700">Start Your Application</div>
+        <div class="form-row">
+          <div class="form-group-light">
+            <label class="form-label-light">First Name</label>
+            <input class="form-control-light" type="text" placeholder="John">
+          </div>
+          <div class="form-group-light">
+            <label class="form-label-light">Last Name</label>
+            <input class="form-control-light" type="text" placeholder="Smith">
+          </div>
+        </div>
+        <div class="form-group-light">
+          <label class="form-label-light">Phone Number</label>
+          <input class="form-control-light" type="tel" placeholder="04XX XXX XXX">
+        </div>
+        <div class="form-group-light">
+          <label class="form-label-light">Email Address</label>
+          <input class="form-control-light" type="email" placeholder="john@example.com">
+        </div>
+        <div class="form-group-light">
+          <label class="form-label-light">Loan Type</label>
+          <select class="form-control-light">
+            <option value="">Select a loan type...</option>
+            <option>Home Loan – First Home Buyer</option>
+            <option>Home Loan – Owner-Occupied</option>
+            <option>Investment Property Loan</option>
+            <option>Refinance / Switch Lender</option>
+            <option>Self-Employed / Low Doc</option>
+            <option>Asset Finance – Vehicle</option>
+            <option>Asset Finance – Equipment</option>
+            <option>Commercial Property</option>
+            <option>Business / Working Capital</option>
+            <option>SMSF Lending</option>
+            <option>Non-Resident Loan</option>
+          </select>
+        </div>
+        <div class="form-group-light">
+          <label class="form-label-light">Brief Message</label>
+          <textarea class="form-control-light" rows="3" placeholder="Tell us about your situation..."></textarea>
+        </div>
+        <button class="btn-primary" style="width:100%;padding:15px;font-size:16px;border-radius:10px;margin-top:4px">Send Enquiry →</button>
+        <p style="font-size:11px;color:var(--text-muted);margin-top:14px;text-align:center">By submitting you agree to our <a href="https://outlookfinance.com.au/privacy-policy/" style="color:var(--navy)">Privacy Policy</a>. ACL 418711.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo-wrap">
+        <div class="logo-icon">O</div>
+        <div class="logo-text">
+          <span class="logo-name">Outlook Finance</span>
+          <span class="logo-tag">Bankstown · Est. 2010</span>
+        </div>
+      </div>
+      <p class="footer-desc">Western Sydney's specialist mortgage and finance brokerage. We find finance solutions for home buyers, investors, self-employed borrowers, and businesses across our broad specialist lender panel.</p>
+      <p class="footer-acl">Australian Credit Licence 418711 | ABN 73 132 561 874<br>Level 2, 300 Chapel Road, Bankstown NSW 2200<br>Regulated by ASIC | Member of MFAA</p>
+      <div class="footer-socials">
+        <a class="social-btn" href="https://www.facebook.com/outlookfinance" target="_blank">f</a>
+        <a class="social-btn" href="https://www.instagram.com" target="_blank">ig</a>
+        <a class="social-btn" href="https://www.linkedin.com" target="_blank">in</a>
+        <a class="social-btn" href="https://www.youtube.com/@outlookfinance804" target="_blank">yt</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-heading">Home Loans</div>
+      <ul class="footer-links">
+        <li><a href="#">First Home Buyers</a></li>
+        <li><a href="#">Investment Loans</a></li>
+        <li><a href="#">Refinance & Cashout</a></li>
+        <li><a href="#">Low Doc / Self-Employed</a></li>
+        <li><a href="#">Non-Resident Loans</a></li>
+        <li><a href="#">SMSF Lending</a></li>
+        <li><a href="#">Guarantor Loans</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-heading">Finance Products</div>
+      <ul class="footer-links">
+        <li><a href="#">Asset Finance</a></li>
+        <li><a href="#">Car & Motor Vehicle</a></li>
+        <li><a href="#">Commercial Property</a></li>
+        <li><a href="#">No-Doc Loans</a></li>
+        <li><a href="#">Lease Doc Loans</a></li>
+        <li><a href="#">Business Lending</a></li>
+        <li><a href="#">Invoice Finance</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-heading">Tools & Info</div>
+      <ul class="footer-links">
+        <li><a href="#calculators">Repayment Calculator</a></li>
+        <li><a href="#calculators">Borrowing Power</a></li>
+        <li><a href="#calculators">Stamp Duty Calculator</a></li>
+        <li><a href="#calculators">LVR & LMI Calculator</a></li>
+        <li><a href="#blog">Finance Focus Blog</a></li>
+        <li><a href="https://outlookfinance.com.au/target-market-determinations/">TMD Documents</a></li>
+        <li><a href="https://outlookfinance.com.au/privacy-policy/">Privacy Policy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-bottom-text">© 2025 Outlook Finance Pty Ltd. ACL 418711. ABN 73 132 561 874. All rights reserved.</div>
+    <div class="footer-bottom-text">
+      <a href="https://outlookfinance.com.au/privacy-policy/" style="color:inherit;margin-right:16px">Privacy Policy</a>
+      <a href="https://outlookfinance.com.au/target-market-determinations/" style="color:inherit;margin-right:16px">TMD</a>
+      <a href="#contact" style="color:inherit">Contact</a>
+    </div>
+  </div>
+  <div style="max-width:1400px;margin:0 auto;padding:20px 0;border-top:1px solid rgba(201,168,76,0.1)">
+    <p style="font-size:10px;color:rgba(255,255,255,0.2);line-height:1.7">
+      Disclaimer: Outlook Finance is a credit representative (ACL 418711) regulated by ASIC under the National Consumer Credit Protection Act 2009. All loan products are subject to lender approval, credit assessment, and individual eligibility criteria. Interest rates and comparison rates are indicative only and subject to change. Comparison rates are calculated on a $150,000 secured loan over 25 years. Warning: This comparison rate is true only for the example given and may not include all fees and charges. Different terms, fees, or other loan amounts might result in a different comparison rate. Calculator results are estimates only and should not be relied upon as financial advice. Always obtain independent legal and financial advice before entering into a loan agreement. Outlook Finance Pty Ltd ABN 73 132 561 874. Level 2, 300 Chapel Road, Bankstown NSW 2200. Phone: 1300 432 961.
+    </p>
+  </div>
+</footer>
+
+<!-- ===== JAVASCRIPT ===== -->
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+// ===== HERO QUICK CALC =====
+function heroCalc() {
+  const amt = parseFloat(document.getElementById('heroLoan').value) || 0;
+  if (amt < 10000) { document.getElementById('heroResult').style.display='none'; return; }
+  const r = 5.94/100/12, n = 25*12;
+  const mp = amt * (r * Math.pow(1+r,n)) / (Math.pow(1+r,n) - 1);
+  document.getElementById('heroResultVal').textContent = '$' + Math.round(mp).toLocaleString();
+  document.getElementById('heroResult').style.display = 'flex';
+}
+
+// ===== CALCULATOR SWITCHING =====
+function switchCalc(id, el) {
+  document.querySelectorAll('.calc-panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.calc-tab').forEach(t => t.classList.remove('active'));
+  document.getElementById('calc-'+id).classList.add('active');
+  if(el) el.classList.add('active');
+}
+
+// ===== REPAYMENT CALCULATOR =====
+function calcRepayment() {
+  const amt = parseFloat(document.getElementById('r_amount').value) || 0;
+  const rate = parseFloat(document.getElementById('r_rate').value) / 100 / 12 || 0;
+  const term = parseInt(document.getElementById('r_term').value) * 12;
+  const type = document.getElementById('r_type').value;
+  let monthly;
+  if (type === 'io') { monthly = amt * (parseFloat(document.getElementById('r_rate').value)/100/12); }
+  else { monthly = rate === 0 ? amt/term : amt * (rate * Math.pow(1+rate,term)) / (Math.pow(1+rate,term)-1); }
+  const total = monthly * term;
+  const interest = total - (type==='io' ? 0 : amt);
+  document.getElementById('r_monthly').textContent = '$'+Math.round(monthly).toLocaleString();
+  document.getElementById('r_fort').textContent = '$'+Math.round(monthly*12/26).toLocaleString();
+  document.getElementById('r_weekly').textContent = '$'+Math.round(monthly*12/52).toLocaleString();
+  document.getElementById('r_interest').textContent = '$'+Math.round(type==='io'?monthly*term:interest).toLocaleString();
+  document.getElementById('r_total').textContent = '$'+Math.round(total+(type==='io'?amt:0)).toLocaleString();
+}
+calcRepayment();
+
+// ===== BORROWING POWER =====
+function calcBorrow() {
+  const mult = parseFloat(document.getElementById('b_emp').value);
+  const inc1 = parseFloat(document.getElementById('b_income1').value) || 0;
+  const inc2 = parseFloat(document.getElementById('b_income2').value) || 0;
+  const expenses = parseFloat(document.getElementById('b_expenses').value) || 0;
+  const existing = parseFloat(document.getElementById('b_existing').value) || 0;
+  const deps = parseFloat(document.getElementById('b_deps').value) || 0;
+  const totalIncome = (inc1 + inc2) * mult;
+  const monthlyNet = (totalIncome * 0.72) / 12;
+  const assessRate = 0.09;
+  const r = assessRate/12, n = 30*12;
+  const maxRepay = monthlyNet - expenses - existing - deps;
+  const maxLoan = maxRepay > 0 ? maxRepay * (Math.pow(1+r,n)-1) / (r*Math.pow(1+r,n)) : 0;
+  const consLoan = maxLoan * 0.85;
+  const rDisp = (assessRate-0.03)/12;
+  const monthlyAtMax = maxLoan > 0 ? maxLoan * (rDisp * Math.pow(1+rDisp,n)) / (Math.pow(1+rDisp,n)-1) : 0;
+  document.getElementById('b_power').textContent = '$'+Math.round(maxLoan/1000)*1000 < 0 ? '$0' : '$'+Math.round(Math.max(0,maxLoan/1000))*1000+' (est.)';
+  document.getElementById('b_power').textContent = '$'+Math.max(0,Math.round(maxLoan/5000)*5000).toLocaleString();
+  document.getElementById('b_conservative').textContent = '$'+Math.max(0,Math.round(consLoan/5000)*5000).toLocaleString();
+  document.getElementById('b_repayment').textContent = '$'+Math.round(monthlyAtMax).toLocaleString()+'/mo';
+  document.getElementById('b_bufrate').textContent = '9.0% (buffer)';
+  const msg = maxLoan > 800000 ? '✅ Strong borrowing position. Multiple mainstream lenders available.' :
+    maxLoan > 500000 ? '👍 Good position. Wide lender choice.' :
+    maxLoan > 200000 ? '⚠️ Moderate borrowing power. We can explore options to increase this.' :
+    '📞 Speak to Atish — there may be options to improve your position.';
+  document.getElementById('b_message').textContent = msg;
+}
+calcBorrow();
+
+// ===== STAMP DUTY =====
+function calcStamp() {
+  const state = document.getElementById('s_state').value;
+  const val = parseFloat(document.getElementById('s_value').value) || 0;
+  const buyer = document.getElementById('s_buyer').value;
+  let duty = 0, concession = 0, msg = '';
+  // NSW calculation
+  if (state === 'NSW') {
+    if (val <= 16000) duty = val * 0.0125;
+    else if (val <= 35000) duty = 200 + (val-16000)*0.015;
+    else if (val <= 93000) duty = 485 + (val-35000)*0.0175;
+    else if (val <= 351000) duty = 1500 + (val-93000)*0.035;
+    else if (val <= 1168000) duty = 10530 + (val-351000)*0.045;
+    else if (val <= 3505000) duty = 47295 + (val-1168000)*0.055;
+    else duty = 175830 + (val-3505000)*0.07;
+    if (buyer === 'fhb') {
+      if (val <= 800000) { concession = duty; msg = '🎉 As a First Home Buyer in NSW, you receive a FULL stamp duty exemption on this property!'; }
+      else if (val <= 1000000) { concession = duty * ((1000000-val)/200000); msg = '✅ As a NSW First Home Buyer, you receive a partial stamp duty concession.'; }
+    }
+    if (buyer === 'foreign') duty *= 1.08;
+  } else if (state === 'VIC') {
+    duty = val * 0.055;
+    if (buyer === 'fhb' && val <= 600000) { concession = duty; msg = '🎉 Victorian FHB exemption applies!'; }
+  } else if (state === 'QLD') {
+    if (val <= 350000) duty = val * 0.01;
+    else if (val <= 540000) duty = 3500 + (val-350000)*0.035;
+    else duty = 10150 + (val-540000)*0.0575;
+  } else if (state === 'WA') {
+    if (val <= 120000) duty = val * 0.019;
+    else if (val <= 150000) duty = 2280 + (val-120000)*0.0285;
+    else if (val <= 360000) duty = 3135 + (val-150000)*0.038;
+    else if (val <= 725000) duty = 11115 + (val-360000)*0.045;
+    else duty = 27540 + (val-725000)*0.051;
+  } else { duty = val * 0.04; }
+  const net = Math.max(0, duty - concession);
+  const transfer = Math.min(val*0.0013, 2000) + 140;
+  document.getElementById('s_duty').textContent = '$'+Math.round(duty).toLocaleString();
+  document.getElementById('s_concession').textContent = concession > 0 ? '-$'+Math.round(concession).toLocaleString() : '$0';
+  document.getElementById('s_net').textContent = '$'+Math.round(net).toLocaleString();
+  document.getElementById('s_transfer').textContent = '$'+Math.round(transfer).toLocaleString();
+  document.getElementById('s_total').textContent = '$'+Math.round(net+transfer).toLocaleString();
+  const msgEl = document.getElementById('s_fhbmsg');
+  if (msg) { msgEl.style.display='block'; msgEl.textContent=msg; } else { msgEl.style.display='none'; }
+}
+calcStamp();
+
+// ===== LVR CALCULATOR =====
+function calcLVR() {
+  const val = parseFloat(document.getElementById('l_value').value) || 0;
+  const loan = parseFloat(document.getElementById('l_loan').value) || 0;
+  const purpose = document.getElementById('l_purpose').value;
+  const btype = document.getElementById('l_btype').value;
+  const lvr = val > 0 ? (loan/val)*100 : 0;
+  const deposit = val - loan;
+  let lmi = 0, lmiStatus = '', msg = '';
+  if (lvr <= 80) { lmiStatus = '✅ No LMI Required'; lmi = 0; }
+  else if (lvr <= 85) { lmi = loan * 0.012; lmiStatus = '⚠️ LMI Applies'; }
+  else if (lvr <= 90) { lmi = loan * 0.021; lmiStatus = '⚠️ LMI Applies'; }
+  else if (lvr <= 95) { lmi = loan * 0.034; lmiStatus = '⚠️ LMI Applies (higher premium)'; }
+  else { lmiStatus = '❌ Above max LVR for most lenders'; lmi = 0; }
+  const maxLend = val * 0.8;
+  if (purpose === 'lowdoc' && lvr > 80) msg = '⚠️ Low doc loans are typically capped at 80% LVR. You may need to reduce your loan amount or increase your deposit.';
+  else if (purpose === 'commercial' && lvr > 70) msg = '⚠️ Commercial property loans are typically capped at 70–75% LVR.';
+  else if (btype === 'foreign' && lvr > 65) msg = '⚠️ Non-resident borrowers are typically capped at 60–70% LVR.';
+  else if (lvr <= 80) msg = '✅ Your LVR is within standard lending limits. You have strong options across mainstream lenders.';
+  else msg = '📞 Speak to Atish about LMI options and whether paying LMI makes financial sense for your situation.';
+  document.getElementById('l_lvr').textContent = lvr.toFixed(1)+'%';
+  document.getElementById('l_deposit').textContent = '$'+Math.round(deposit).toLocaleString();
+  document.getElementById('l_lmi').textContent = lmi > 0 ? '$'+Math.round(lmi).toLocaleString()+' (est.)' : '$0';
+  document.getElementById('l_lmistatus').textContent = lmiStatus;
+  document.getElementById('l_max').textContent = '$'+Math.round(maxLend).toLocaleString();
+  document.getElementById('l_message').textContent = msg;
+}
+calcLVR();
+
+// ===== COMPARISON RATE =====
+function calcComparison() {
+  const rate = parseFloat(document.getElementById('c_rate').value)/100 || 0;
+  const amt = parseFloat(document.getElementById('c_amount').value) || 150000;
+  const term = parseInt(document.getElementById('c_term').value) || 25;
+  const annual = parseFloat(document.getElementById('c_annual').value) || 0;
+  const upfront = parseFloat(document.getElementById('c_upfront').value) || 0;
+  const mfee = parseFloat(document.getElementById('c_monthly_fee').value) || 0;
+  const n = term * 12;
+  const r = rate/12;
+  const baseRep = r === 0 ? amt/n : amt * (r*Math.pow(1+r,n))/(Math.pow(1+r,n)-1);
+  const totalFees = upfront + annual*term + mfee*n;
+  // Newton-Raphson to find comparison rate
+  let cr = rate;
+  for (let i=0; i<100; i++) {
+    const mr = cr/12;
+    const pv = (baseRep+mfee) * (1-Math.pow(1+mr,-n))/mr + annual/cr * (1-Math.pow(1+cr,-term)) - amt + upfront;
+    const dpv = -(baseRep+mfee) * n * Math.pow(1+mr,-(n+1)) / mr;
+    const newCr = cr - pv/dpv * 0.0001;
+    if (Math.abs(newCr-cr) < 0.000001) break;
+    cr = Math.max(0, newCr);
+  }
+  // Simpler approximation
+  const totalCost = baseRep*n + totalFees;
+  const effectiveMRate = Math.pow(totalCost/amt, 1/n) - 1;
+  const compRate = ((1+effectiveMRate)*12 - 12) * 100;
+  const approxComp = rate*100 + (totalFees/(amt*term))*100;
+  const displayComp = Math.max(rate*100, approxComp).toFixed(2);
+  const diff = (parseFloat(displayComp) - rate*100).toFixed(2);
+  const mRepIncl = baseRep + mfee + annual/12;
+  document.getElementById('cmp_rate').textContent = displayComp+'%';
+  document.getElementById('cmp_adv').textContent = (rate*100).toFixed(2)+'%';
+  document.getElementById('cmp_diff').textContent = '+'+diff+'%';
+  document.getElementById('cmp_fees').textContent = '$'+Math.round(totalFees).toLocaleString();
+  document.getElementById('cmp_monthly').textContent = '$'+Math.round(mRepIncl).toLocaleString();
+}
+calcComparison();
+
+// ===== FAQ TOGGLE =====
+function toggleFAQ(item) {
+  const isOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+  if (!isOpen) item.classList.add('open');
+}
+
+// ===== Q&A TAB SWITCHING =====
+function switchQA(id, el) {
+  document.querySelectorAll('.qa-panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.qa-tab').forEach(t => t.classList.remove('active'));
+  document.getElementById('qa-'+id).classList.add('active');
+  if(el) el.classList.add('active');
+}
+
+// ===== QUIZ LOGIC =====
+const quizAnswers = {};
+function selectOpt(el, key, val) {
+  el.closest('.quiz-options').querySelectorAll('.quiz-opt').forEach(o => o.classList.remove('selected'));
+  el.classList.add('selected');
+  quizAnswers[key] = val;
+}
+function quizNext(step) {
+  document.querySelectorAll('.quiz-step').forEach(s => s.style.display='none');
+  document.getElementById('step'+step).style.display='block';
+  document.getElementById('quiz-progress').style.width = (step*20)+'%';
+}
+function quizBack(step) { quizNext(step); }
+function quizResult() {
+  document.querySelectorAll('.quiz-step').forEach(s => s.style.display='none');
+  document.getElementById('stepResult').style.display='block';
+  document.getElementById('quiz-progress').style.width='100%';
+  const {purpose, employment, duration, deposit, credit} = quizAnswers;
+  let icon='🏦', title='', text='', products=[];
+  if (purpose === 'asset') {
+    icon='🚗'; title='Asset Finance Available';
+    text='Great news — asset finance requires minimal paperwork. With a driver\'s licence and Medicare card, you can get approved for vehicles under $150,000 today.';
+    products=['No-Financials Auto Loan','Chattel Mortgage','Equipment Finance'];
+  } else if (purpose === 'business') {
+    icon='💼'; title='Business Finance Solutions';
+    text='We have business lending options from working capital to invoice finance. Let Atish match you with the right product for your cash flow needs.';
+    products=['Business Loan','Invoice Finance','Line of Credit','Trade Finance'];
+  } else if (credit === 'major') {
+    icon='🔍'; title='Specialist Lending Required';
+    text='With major credit issues, mainstream banks aren\'t the right fit — but non-conforming and specialist lenders may have solutions depending on your LVR and property. Speak to Atish first.';
+    products=['Non-Conforming Loan','Specialist Lender','Near Prime Option','Private Lending'];
+  } else if (employment === 'selfemployed' && (duration==='lt6m'||duration==='6to12m')) {
+    icon='📋'; title='Specialist Low Doc Required';
+    text='With under 12 months ABN, you\'ll need a specialist non-bank lender. We have options from 6 months ABN — max LVR 70–75%, with industry experience considered.';
+    products=['Low Doc Home Loan','Alt Doc Loan','Non-Bank Specialist'];
+  } else if (employment === 'selfemployed') {
+    icon='📋'; title='Low Doc Options Available';
+    text='Self-employed with 1–2+ years ABN? You have solid options. We can use BAS statements or accountant letters to demonstrate income across 10+ specialist lenders.';
+    products=['Low Doc Loan','BAS-Based Assessment','Alt Doc','Full Doc (2yr)'];
+  } else if (deposit === 'lt5') {
+    icon='🏠'; title='First Home Buyer Options';
+    text='With under 5% deposit, the First Home Guarantee (government backed, no LMI) or a guarantor loan could be perfect for you. Let\'s explore your options.';
+    products=['First Home Guarantee','Guarantor Loan','Family Pledge'];
+  } else {
+    icon='✅'; title='You\'re in a Strong Position!';
+    text='Based on your answers, you have good options across mainstream and specialist lenders. Atish can find you the sharpest rate across our broad lender panel.';
+    products=['Variable Rate Loan','Fixed Rate','Split Loan','Offset Account'];
+  }
+  document.getElementById('quizResultContent').innerHTML = `
+    <div class="quiz-result-icon">${icon}</div>
+    <div class="quiz-result-title">${title}</div>
+    <div class="quiz-result-text">${text}</div>
+    <div class="quiz-result-products">${products.map(p=>`<span class="result-pill">${p}</span>`).join('')}</div>
+    <a href="#contact" class="btn-primary" style="display:inline-block;padding:14px 32px">Book Free Consultation with Atish →</a>
+    <div style="margin-top:16px"><button class="quiz-back" onclick="quizNext(1);document.getElementById('quiz-progress').style.width='20%'">← Start Again<
